@@ -28,6 +28,15 @@ DosageInstruction-orientiert:
        }
 ]
 }
+
+{
+ "self": "http://martin-nally.name#",
+ "bornOn": {
+    "_value": "1957-01-05",
+    "_datatype": "https://tools.ietf.org/html/rfc3339"
+    }
+}
+
 2) Amoxicilin einmalige Einnahme am 1.5., morgens, verordnet am 25.4.24 (impliziert, sofortige Gabe)
 3) Amoxicilin einmalig 2 Tabletten, verordnet am 25.4.24 (impliziert, sofortige Gabe)
 4) Amoxicilin täglich 2 Tabletten bzw. 20mg für 7 Tage, verordnet am 25.4.24 (impliziert, sofortige Gabe)
