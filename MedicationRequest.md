@@ -6,25 +6,25 @@ Requirements:
 
 DosageInstruction-orientiert:
 
-1) Amoxicilin einmalig, verordnet am 25.4.24 (impliziert, sofortige Gabe)
+1) Amoxicilin (20 mg) einmalig, verordnet am 25.4.24 um 15 Uhr (impliziert, sofortige Gabe)
 ```json
 {
-"authoredOn": 
+"authoredOn": "2024-04-25T15:00:00Z"
 "dosageInstruction":  [
-        {     
-            "sequence": 1,
-            "text": "Amoxicilin - 1 tablet - once a day",
-            "doseAndRate":  [
-                {
-                    "doseQuantity": {
-                        "value": 1,
-                        "unit": "tablet",
-                        "system": "http://unitsofmeasure.org",
-                        "code": ""
-                    }
-                }
-            ]
-       }
+   {     
+      "sequence": 1,
+      "text": "20 mg Amoxicilin - once a day",
+      "doseAndRate":  [
+         {
+            "doseQuantity": {
+               "value": 20,
+               "unit": "milligram",
+               "system": "http://unitsofmeasure.org",
+               "code": "mg"
+            }
+         }
+      ]
+}
 ]
 }
 ```
