@@ -11,7 +11,7 @@ DosageInstruction-orientiert:
 {
 "dosageInstruction":  [
         {     
-            ...
+            ```...```
             "sequence": 1,
             "text": "Amoxicilin - 1 tablet - once a day",
             "timing": {
