@@ -1,4 +1,6 @@
-# Element: Dosage
+# Element: MedicationRequest
+
+## Element: Dosage
 
 The FHIR Dosage element is complex but essential to achieve medicines interoperability. Extensive implementation guidance with numerous clinically appropriate examples are documented within this guide.
 
