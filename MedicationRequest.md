@@ -25,6 +25,7 @@ DosageInstruction-orientiert:
                     }
                 }
             ]
+         }
       ]
 }
 2) Amoxicilin einmalige Einnahme am 1.5., morgens, verordnet am 25.4.24 (impliziert, sofortige Gabe)
