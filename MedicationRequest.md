@@ -7,6 +7,7 @@ Requirements:
 DosageInstruction-orientiert:
 
 1) Amoxicilin einmalig, verordnet am 25.4.24 (impliziert, sofortige Gabe)
+'''
 {
 "dosageInstruction":  [
         {
