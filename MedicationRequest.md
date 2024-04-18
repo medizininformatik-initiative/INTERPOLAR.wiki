@@ -1,8 +1,22 @@
-# Element: MedicationRequest
+# MedicationRequest
+
+Examples:
+1) Amoxicilin einmalig, verordnet am 25.4.24 (impliziert, sofortige Gabe)
+2) Amoxicilin einmalige Einnahme am 1.5., morgens, verordnet am 25.4.24 (impliziert, sofortige Gabe)
+3) Amoxicilin einmalig 2 Tabletten, verordnet am 25.4.24 (impliziert, sofortige Gabe)
+4) Amoxicilin täglich 2 Tabletten bzw. 20mg für 7 Tage, verordnet am 25.4.24 (impliziert, sofortige Gabe)
+
+
 
 ## Element: Dosage
-
-The FHIR Dosage element is complex but essential to achieve medicines interoperability. Extensive implementation guidance with numerous clinically appropriate examples are documented within this guide.
+### sequence
+### timing: duration, bounds and count
+### timing: when, offset, dayofWeek, timeOfDay, event and code
+### timing: frequency and period
+### asNeeded
+### method
+### doseAndRate
+### maxDosePer
 
 
 ````json
