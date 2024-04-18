@@ -9,14 +9,11 @@ DosageInstruction-orientiert:
 1) Amoxicilin einmalig, verordnet am 25.4.24 (impliziert, sofortige Gabe)
 ```json
 {
+"authoredOn": 
 "dosageInstruction":  [
         {     
-            ```...```
             "sequence": 1,
             "text": "Amoxicilin - 1 tablet - once a day",
-            "timing": {
-                "event": "2024-04-25T15:00:00Z"
-                },
             "doseAndRate":  [
                 {
                     "doseQuantity": {
@@ -32,6 +29,9 @@ DosageInstruction-orientiert:
 }
 ```
 2) Amoxicilin einmalige Einnahme am 1.5., morgens, verordnet am 25.4.24 (impliziert, sofortige Gabe)
+            "timing": {
+                "event": "2024-04-25T15:00:00Z"
+                },
 3) Amoxicilin einmalig 2 Tabletten, verordnet am 25.4.24 (impliziert, sofortige Gabe)
 4) Amoxicilin täglich 2 Tabletten bzw. 20mg für 7 Tage, verordnet am 25.4.24 (impliziert, sofortige Gabe)
 5) Amoxicilin 2-2-2-2 ab 1.5.24 für 7 Tage, verordnet am 25.4.24
