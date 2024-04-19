@@ -8,6 +8,6 @@ Um in Echtzeit eine Aussage darüber treffen können, welche Medikamente einen P
 
 ### Werden die Namen der Patienten in der Ressource Patient benötigt?
 
-Die Angabe des Namens in der `Patient` Ressource ist unbedingt notwendig, da dieser im Frontend (in der Referenzimplementierung Redcap) für die Stationsapother/innen angezeigt werden soll, um eine Zuordnung der Patienten zu gewährleisten. Die Daten verlassen nicht die klinische Domäne.
+...
 
 ## Technische Fragen
