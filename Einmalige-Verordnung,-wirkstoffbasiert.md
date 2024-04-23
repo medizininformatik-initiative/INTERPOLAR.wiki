@@ -1,6 +1,4 @@
-## Einmalige Verordnung, wirkstoffbasiert 
-
-#### Amoxicillin 1000mg 4x täglich (bzw. 1-1-1-1) für 7 Tage ab 1.5.24
+## Amoxicillin 1000mg 4x täglich (bzw. 1-1-1-1) für 7 Tage ab 1.5.24
 
 ```json
 {
