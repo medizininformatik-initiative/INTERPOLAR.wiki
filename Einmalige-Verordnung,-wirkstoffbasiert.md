@@ -79,10 +79,10 @@ Reiner Wirkstoff wird 4 Mal täglich in derselben Dosis verordnet immer zu den 3
 
 Entspricht dem gleichen wie Beispiel (1) nur morgens die doppelte Dosis, zu allen anderen Zeiten weiterhin die einfache Dosis.
 
-Um das Auszudrücken wird empfohlen, für alle Einzelgaben mit gleicher Dosis jeweils eine eigene dosageInstruction anzulegen, die sich nur in Verabreichungszeiten (timing.repeat.when oder timing.repeat.timeOfDay) und der Verabreichungsfrequenz (timing.repeat.frequency) sowie in der Dosismenge (doseAndRate.doseQuantity.value) unterscheiden.  
+Um das Auszudrücken wird empfohlen, für alle Einzelgaben mit gleicher Dosis jeweils eine eigene dosageInstruction anzulegen, die sich nur in Verabreichungszeiten (*timing.repeat.when* oder *timing.repeat.timeOfDay*) und der Verabreichungsfrequenz (*timing.repeat.frequency*) sowie in der Dosismenge (*doseAndRate.doseQuantity.value*) unterscheiden.  
 
 Beachte:        
-* beide dosageInstruction haben die selbe sequence 1, da sie zeitgleich ausgeführt werden
+* beide dosageInstruction haben die selbe sequence = 1, da sie zeitgleich ausgeführt werden
 
 ```json
 {
