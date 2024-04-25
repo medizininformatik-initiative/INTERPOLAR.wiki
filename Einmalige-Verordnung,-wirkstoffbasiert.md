@@ -178,3 +178,101 @@ Beachte:
     ]
 }
 ```
+## (3) MedicationRequest: Amoxicillin 1000mg 4x täglich (1-1-1-1) für 7 Tage ab 1.5.24 und 500mg 4x täglich (1-1-1-1) für weitere 7 Tage 
+
+MedicationRequest die hintereinander ausgeführt werden sollen, ergeben sich durch die unterschiedliche Sequenz-Nummer.
+
+```json
+{
+    "resourceType": "MedicationRequest",
+    "medicationReference": {
+        "reference": "Medication/internal_id_of_fhir_object_of_medication_amoxicillin"
+    },
+    "status": "active",
+    "intent": "order",
+    "dosageInstruction": [{
+            "sequence": 1,
+            "text": "Amoxicillin 1000mg 4x täglich 1 Dosis (bzw. 1-1-1-1) für 7 Tage ab 1.5.24",
+            "route": {
+                "coding": [{
+                        "code": "20053000",
+                        "system": "http://standardterms.eqdm.eu",
+                        "display": "Oral use"
+                    }, {
+                        "code": "26643006",
+                        "system": "http://snomed.info/sct",
+                        "display": "Oral route"
+                    }
+                ]
+            },
+            "timing": {
+                "event": [
+                    "2021-12-21T11:41:00+01:00"
+                ],
+                "repeat": {
+                    "boundsDuration": {
+                        "value": 7,
+                        "unit": "Day",
+                        "system": "http://unitsofmeasure.org",
+                        "code": "d"
+                    },
+                    "frequency": 4,
+                    "period": 1,
+                    "periodUnit": "d",
+                    "when": ["CM", "CD", "CV", "HS"]
+                }
+            },
+            "doseAndRate": {
+                "type": "ordered",
+                "doseQuantity": {
+                    "value": "1000",
+                    "unit": "milligram",
+                    "system": "http://unitsofmeasure.org",
+                    "code": "mg"
+                }
+            }
+        }, {
+            "sequence": 2,
+            "text": "Amoxicillin 500mg 1x täglich 1 Dosis (bzw. 1-1-1-1) für weitere 7 Tage",
+            "route": {
+                "coding": [{
+                        "code": "20053000",
+                        "system": "http://standardterms.eqdm.eu",
+                        "display": "Oral use"
+                    }, {
+                        "code": "26643006",
+                        "system": "http://snomed.info/sct",
+                        "display": "Oral route"
+                    }
+                ]
+            },
+            "timing": {
+                "event": [
+                    "2021-12-21T11:41:00+01:00"
+                ],
+                "repeat": {
+                    "boundsDuration": {
+                        "value": 7,
+                        "unit": "Day",
+                        "system": "http://unitsofmeasure.org",
+                        "code": "d"
+                    },
+                    "frequency": 4,
+                    "period": 1,
+                    "periodUnit": "d",
+                    "when": ["CM", "CD", "CV", "HS"]
+                }
+            },
+            "doseAndRate": {
+                "type": "ordered",
+                "doseQuantity": {
+                    "value": "500",
+                    "unit": "milligram",
+                    "system": "http://unitsofmeasure.org",
+                    "code": "mg"
+                }
+            }
+        }
+    ]
+}
+```
