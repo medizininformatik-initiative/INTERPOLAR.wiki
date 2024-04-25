@@ -19,7 +19,7 @@
     }
 }
 ```
-## (1) MedicationRequest: Amoxicillin 1000mg 4x täglich (bzw. 1-1-1-1) für 7 Tage ab 1.5.24
+## (1) MedicationRequest: Amoxicillin 500mg 4x täglich (bzw. 1-1-1-1) für 7 Tage ab 1.5.24
 
 Reiner Wirkstoff wird 4 Mal täglich in derselben Dosis verordnet immer zu den 3 Hauptmahlzeiten und vor dem Schlafengehen.
 
@@ -33,7 +33,7 @@ Reiner Wirkstoff wird 4 Mal täglich in derselben Dosis verordnet immer zu den 3
     "intent": "order",
     "dosageInstruction": [{
         "sequence": 1,
-        "text": "Amoxicillin 1000mg 4x täglich (1-1-1-1) für 7 Tage ab 1.5.24",
+        "text": "Amoxicillin 500mg 4x täglich (1-1-1-1) für 7 Tage ab 1.5.24",
         "route": {
             "coding": [{
                 "code": "20053000",
@@ -65,7 +65,7 @@ Reiner Wirkstoff wird 4 Mal täglich in derselben Dosis verordnet immer zu den 3
         "doseAndRate": {
             "type": "ordered",
             "doseQuantity": {
-                "value": "1000",
+                "value": "500",
                 "unit": "milligram",
                 "system": "http://unitsofmeasure.org",
                 "code": "mg"
@@ -75,7 +75,7 @@ Reiner Wirkstoff wird 4 Mal täglich in derselben Dosis verordnet immer zu den 3
 }
 ```
 
-## (2) MedicationRequest: Amoxicillin 1000mg 4x täglich (2-1-1-1) für 7 Tage ab 1.5.24
+## (2) MedicationRequest: Amoxicillin 500mg 4x täglich (2-1-1-1) für 7 Tage ab 1.5.24
 
 Entspricht dem gleichen wie Beispiel (1) nur morgens die doppelte Dosis, zu allen anderen Zeiten weiterhin die einfache Dosis.
 
@@ -94,7 +94,7 @@ Beachte:
     "intent": "order",
     "dosageInstruction": [{
             "sequence": 1,
-            "text": "Amoxicillin 1000mg 3x täglich 1 Dosis (bzw. 0-1-1-1) für 7 Tage ab 1.5.24",
+            "text": "Amoxicillin 500mg 3x täglich 1 Dosis (bzw. 0-1-1-1) für 7 Tage ab 1.5.24",
             "route": {
                 "coding": [{
                         "code": "20053000",
@@ -127,7 +127,7 @@ Beachte:
             "doseAndRate": {
                 "type": "ordered",
                 "doseQuantity": {
-                    "value": "1000",
+                    "value": "500",
                     "unit": "milligram",
                     "system": "http://unitsofmeasure.org",
                     "code": "mg"
@@ -135,7 +135,7 @@ Beachte:
             }
         }, {
             "sequence": 1,
-            "text": "Amoxicillin 2000mg 1x täglich 1 Dosis (bzw. 1-0-0-0) für 7 Tage ab 1.5.24",
+            "text": "Amoxicillin 1000mg 1x täglich 1 Dosis (bzw. 1-0-0-0) für 7 Tage ab 1.5.24",
             "route": {
                 "coding": [{
                         "code": "20053000",
@@ -168,7 +168,7 @@ Beachte:
             "doseAndRate": {
                 "type": "ordered",
                 "doseQuantity": {
-                    "value": "2000",
+                    "value": "1000",
                     "unit": "milligram",
                     "system": "http://unitsofmeasure.org",
                     "code": "mg"
