@@ -45,4 +45,12 @@ Arrows indicate a communicate relationship, e.g. between docker containers. They
 ## 3-layer view (incl. inter-layer relationships)
 ![3-layer view](https://github.com/medizininformatik-initiative/INTERPOLAR/assets/11329281/f961838b-f738-47b8-9f93-bee5db8cea71)
 
+Inter-layer relationships are visualized as colored edges between elements from different layers.
 
+Inter-layer relationships DL-LTL:
+* Usage / is-done-by: Between functions (DL) and application systems (LTL). There is a organizational unit involved, too, but it is not vizualized.
+* Is-represented-by / is-stored-by (dashed edges): Between object types (DL) and application systems (LTL). Object types can be represented by a representation form, e.g. a data set in a database, a xml-file or a FHIR resource. These representation forms can stored in an application system.
+
+Inter-layer relationships LTL-PTL:
+* Is-required-for-functionality: Between an application system and a physical data processing component, when the linked application system is executed on the physical data processing component.
+* Is-required-for-storage: Between an application system and a physical data processing component, when the linked application system or data for which it is responsible for is stored on the physical data processing component.
