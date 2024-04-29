@@ -11,27 +11,38 @@ Download-Link: https://www.3lgm2.de/en/Downloads/3LGM2_Tool/
 
 Further information on the methodology can be found at https://www.3lgm2.de/en/Meta_Model.
 
-## 3-layer view (incl. inter-layer relationships)
-![3-layer view](https://github.com/medizininformatik-initiative/INTERPOLAR/assets/11329281/5661c6c5-711f-4ace-9c2b-a5a20b375e74)
-
 ## domain layer
 ![domain layer](https://github.com/medizininformatik-initiative/INTERPOLAR/assets/11329281/26c09aff-cd97-4f4c-ade3-06fba37b4260)
 
-Object types (elipsis) involved.
-Functions (rectangles) of the CDS tool chain.
+Object types (elipsis) involved. <br>
+Functions (rectangles) of the CDS tool chain. <br>
 Colors:
 * Green: MII, e.g. CDS object types.
 * Turkis: CDS tool chain ingesting and processing.
 * Gray: CDS tool chain information (object type).
 * Light blue: CDS tool chain presenting and collection data incl. information for / from Frontend.
 * White: Funktions supported in a later version.
-Arrow from object type to function: The function interprets the object type.
-Arrow from function to object type: The function processes/creates the object type.
+
+Arrow from object type to function: The function interprets the object type. <br>
+Arrow from function to object type: The function processes/creates the object type. <br>
 Back and forth arrow: The functions interprets as well as processes/creates the object type.
 
 ## logical tool layer
 ![logical tool layer](https://github.com/medizininformatik-initiative/INTERPOLAR/assets/11329281/114feb1c-a87b-445a-8ff5-d47c8ee68d22)
 
+Application systems (rounded rectangles) with their invoking (circles), reacting (triangles) interfaces and storage relationships (yellow barrels). Arrows indicate a communication relationship initiated by a invoking interface to a reacting interface. <br>
+The numbers illustrate a typical sequence of transactions. 
 
 ## physical tool layer
-![physical tool layer](https://github.com/medizininformatik-initiative/INTERPOLAR/assets/11329281/95744fd1-10ae-4dfc-a99e-96cf64b93f2f)
+![physical tool layer](https://github.com/medizininformatik-initiative/INTERPOLAR/assets/11329281/12919f2b-afce-48a4-95ce-cf024ffdb8bb)
+
+Rectangles are physical or virtual data processing components. There are 3 device classes defined in the model:
+* Yellow: virtual machine
+* Light violet: docker compose setup
+* Green, light blue, gray: docker container
+Arrows indicate a communicate relationship, e.g. between docker containers. They indicate a part-of as well as a virtualizes / is virtualized by relationship between components of a different device class.
+
+## 3-layer view (incl. inter-layer relationships)
+![3-layer view](https://github.com/medizininformatik-initiative/INTERPOLAR/assets/11329281/f961838b-f738-47b8-9f93-bee5db8cea71)
+
+
