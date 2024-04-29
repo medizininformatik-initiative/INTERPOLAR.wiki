@@ -1,6 +1,6 @@
 # CDS tool chain IT-architecture
 
-The "3LGM²-Tool" software is used for modeling the CDS tool chain IT-architecture:
+The "3LGM²-Tool" software is used for modeling the CDS tool chain IT-architecture (model file: 'interpolar-model.3lgm' in the repo):
 
 Homepage: https://www.3lgm2.de/en/
 Download-Link: https://www.3lgm2.de/en/Downloads/3LGM2_Tool/
