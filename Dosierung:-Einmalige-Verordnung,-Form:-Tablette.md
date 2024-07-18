@@ -1,22 +1,64 @@
-## Medication: reiner Wirkstoff "Amoxicillin"
+## Medication: Tablette "Amoxicillin"
 
 ```json
 {
     "resourceType": "Medication",
-    "id": "internal_id_of_fhir_object_of_medication_amoxicilin",
+    "id": "mii-exa-medikation-medication-ass-100",
     "meta": {
-        "profile": [
+        "profile":  [
             "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/Medication"
         ]
     },
     "code": {
-        "coding": [{
+        "coding":  [
+            {
+                "code": "02394380",
+                "system": "http://fhir.de/CodeSystem/ifa/pzn",
+                "display": "KORREKTES DISPLAY SUCHEN!"
+            },
+            {
                 "system": "http://fhir.de/CodeSystem/bfarm/atc",
                 "code": "J01CA04",
                 "display": "Amoxicillin"
             }
         ]
-    }
+    },
+    "form": {
+        "coding":  [
+            {
+                "code": "10219000",
+                "system": "http://standardterms.edqm.eu",
+                "display": "Tablet"
+            }
+        ]
+    },
+    "ingredient":  [
+        {
+            "itemCodeableConcept": {
+                "coding":  [
+                    {
+                        "code": "8935",
+                        "system": "http://fhir.de/CodeSystem/ask",
+                        "display": "Amoxicillin"
+                    }
+                ]
+            },
+            "strength": {
+                "numerator": {
+                    "value": 500,
+                    "code": "mg",
+                    "system": "http://unitsofmeasure.org",
+                    "unit": "milligram"
+                },
+                "denominator": {
+                    "value": 1,
+                    "code": "10219000",
+                    "system": "http://standardterms.edqm.eu",
+                    "unit": "Tablet"
+                }
+            }
+        }
+    ]
 }
 ```
 ## (1) MedicationRequest: Amoxicillin 500mg 4x täglich (bzw. 1-1-1-1) für 7 Tage ab 1.5.24
