@@ -19,9 +19,9 @@
     }
 }
 ```
-## (1) MedicationRequest: Amoxicillin 500mg 4x täglich (bzw. 1-1-1-1) für 7 Tage ab 1.5.24
 
-Reiner Wirkstoff wird 4 Mal täglich in derselben Dosis verordnet immer zu den 3 Hauptmahlzeiten und vor dem Schlafengehen.
+## 1. Amoxicilin 500 mg verordnet am 25.4.24 um 14:37:41 Uhr für eine einmalige sofortige Gabe
+dosageInstruction.timing.event entspricht in diesem Fall dem Zeitpunkt von 'authoredOn'. Weil in der MedicationRequest kein explizites Datum für die Gabe angegeben wurde.
 
 ```json
 {
@@ -31,9 +31,10 @@ Reiner Wirkstoff wird 4 Mal täglich in derselben Dosis verordnet immer zu den 3
     },
     "status": "active",
     "intent": "order",
+    "authoredOn": "2024-04-25T14:37:41+01:00",
     "dosageInstruction": [{
         "sequence": 1,
-        "text": "Amoxicillin 500mg 4x täglich (1-1-1-1) für 7 Tage ab 1.5.24",
+        "text": "Amoxicilin 500 mg verordnet am 25.4.24 um 14:37:41 Uhr für eine einmalige sofortige Gabe",
         "route": {
             "coding": [{
                 "code": "20053000",
@@ -47,7 +48,95 @@ Reiner Wirkstoff wird 4 Mal täglich in derselben Dosis verordnet immer zu den 3
         },
         "timing": {
             "event": [
-                "2021-12-21T11:41:00+01:00"
+                "2024-04-25T14:37:41+01:00"
+            ]},
+        "doseAndRate": {
+            "type": "ordered",
+            "doseQuantity": {
+                "value": "500",
+                "unit": "milligram",
+                "system": "http://unitsofmeasure.org",
+                "code": "mg"
+            }
+        }
+    }]
+}
+```
+
+## 1. Amoxicilin 500 mg verordnet am 25.4.24 um 14:37:41 Uhr einmalige Gabe am nächsten Tag morgens
+```json
+{
+    "resourceType": "MedicationRequest",
+    "medicationReference": {
+        "reference": "Medication/internal_id_of_fhir_object_of_medication_amoxicillin"
+    },
+    "status": "active",
+    "intent": "order",
+    "authoredOn": "2024-04-25T14:37:41+01:00",
+    "dosageInstruction": [{
+        "sequence": 1,
+        "text": "Amoxicilin 500 mg verordnet am 25.4.24 um 14:37:41 Uhr einmalige Gabe am nächsten Tag morgens",
+        "route": {
+            "coding": [{
+                "code": "20053000",
+                "system": "http://standardterms.eqdm.eu",
+                "display": "Oral use"
+            }, {
+                "code": "26643006",
+                "system": "http://snomed.info/sct",
+                "display": "Oral route"
+            }]
+        },
+        "timing": {
+            "event": [
+                "2024-04-26"
+            ],
+            "repeat": {
+                "count": 1,
+                "when": ["CM"]
+            }},
+        "doseAndRate": {
+            "type": "ordered",
+            "doseQuantity": {
+                "value": "500",
+                "unit": "milligram",
+                "system": "http://unitsofmeasure.org",
+                "code": "mg"
+            }
+        }
+    }]
+}
+```
+
+## 1. MedicationRequest: Amoxicillin 500 mg 4x täglich (bzw. 1-1-1-1) für 7 Tage ab 1.5.24
+
+Reiner Wirkstoff 500 mg wird 4 Mal täglich in derselben Dosis verordnet immer zu den 3 Hauptmahlzeiten und vor dem Schlafengehen.
+
+```json
+{
+    "resourceType": "MedicationRequest",
+    "medicationReference": {
+        "reference": "Medication/internal_id_of_fhir_object_of_medication_amoxicillin"
+    },
+    "status": "active",
+    "intent": "order",
+    "dosageInstruction": [{
+        "sequence": 1,
+        "text": "Amoxicillin 500 mg 4x täglich (1-1-1-1) für 7 Tage ab 1.5.24",
+        "route": {
+            "coding": [{
+                "code": "20053000",
+                "system": "http://standardterms.eqdm.eu",
+                "display": "Oral use"
+            }, {
+                "code": "26643006",
+                "system": "http://snomed.info/sct",
+                "display": "Oral route"
+            }]
+        },
+        "timing": {
+            "event": [
+                "2024-05-01T06:00:00+01:00"
             ],
             "repeat": {
                 "boundsDuration": {
@@ -75,11 +164,11 @@ Reiner Wirkstoff wird 4 Mal täglich in derselben Dosis verordnet immer zu den 3
 }
 ```
 
-## (2) MedicationRequest: Amoxicillin 500mg 4x täglich (2-1-1-1) für 7 Tage ab 1.5.24
+## 1. MedicationRequest: Amoxicillin 500 mg 4x täglich (2-1-1-1) für 7 Tage ab 1.5.24
 
 Entspricht dem gleichen wie Beispiel (1) nur morgens die doppelte Dosis, zu allen anderen Zeiten weiterhin die einfache Dosis.
 
-Um das Auszudrücken wird empfohlen, für alle Einzelgaben mit gleicher Dosis jeweils eine eigene dosageInstruction anzulegen, die sich nur in Verabreichungszeiten (*timing.repeat.when* oder *timing.repeat.timeOfDay*) und der Verabreichungsfrequenz (*timing.repeat.frequency*) sowie in der Dosismenge (*doseAndRate.doseQuantity.value*) unterscheiden.  
+Um das Auszudrücken wird empfohlen, für alle Einzelgaben mit gleicher Dosis eine dosageInstruction anzulegen, die sich nur in Verabreichungszeiten (*timing.repeat.when* oder *timing.repeat.timeOfDay*) und der Verabreichungsfrequenz (*timing.repeat.frequency*) sowie in der Dosismenge (*doseAndRate.doseQuantity.value*) unterscheiden.  
 
 Beachte:        
 * beide dosageInstruction haben die selbe sequence = 1, da sie zeitgleich ausgeführt werden
@@ -93,8 +182,8 @@ Beachte:
     "status": "active",
     "intent": "order",
     "dosageInstruction": [{
-            "sequence": 1,
-            "text": "Amoxicillin 500mg 3x täglich 1 Dosis (bzw. 0-1-1-1) für 7 Tage ab 1.5.24",
+            "sequence": 1, // Diese dosageInstruction wird mit allen anderen dosageInstruction der Sequenz 1 (sequence = 1) parallel ausgeführt
+            "text": "Amoxicillin 500 mg 3x täglich 1 Dosis (bzw. 0-1-1-1) für 7 Tage ab 1.5.24",
             "route": {
                 "coding": [{
                         "code": "20053000",
@@ -135,7 +224,7 @@ Beachte:
             }
         }, {
             "sequence": 1,
-            "text": "Amoxicillin 1000mg 1x täglich 1 Dosis (bzw. 1-0-0-0) für 7 Tage ab 1.5.24",
+            "text": "Amoxicillin 1000 mg 1x täglich 1 Dosis (bzw. 1-0-0-0) für 7 Tage ab 1.5.24",
             "route": {
                 "coding": [{
                         "code": "20053000",
@@ -178,9 +267,9 @@ Beachte:
     ]
 }
 ```
-## (3) MedicationRequest: Amoxicillin 1000mg 4x täglich (1-1-1-1) für 7 Tage ab 1.5.24 und 500mg 4x täglich (1-1-1-1) für weitere 7 Tage (also ab dem 8.5.24) 
+## 1. MedicationRequest: Amoxicillin 1000mg 4x täglich (1-1-1-1) für 7 Tage ab 1.5.24 und 500mg 4x täglich (1-1-1-1) für weitere 7 Tage (also ab dem 8.5.24) 
 
-MedicationRequest die hintereinander ausgeführt werden sollen, ergeben sich durch die unterschiedliche Sequenz-Nummer.
+MedicationRequest die hintereinander ausgeführt werden sollen, ergeben sich durch die aufsteigende Sequenz-Nummer (dosageInstruction.sequence).
 
 ```json
 {
@@ -276,3 +365,16 @@ MedicationRequest die hintereinander ausgeführt werden sollen, ergeben sich dur
     ]
 }
 ```
+
+
+[ ] Amoxicilin einmalig 2 Tabletten, verordnet am 25.4.24 (impliziert, sofortige Gabe)
+[ ] Amoxicilin täglich 2 Tabletten bzw. 20mg für 7 Tage, verordnet am 25.4.24 (impliziert, sofortige Gabe)
+[ ] Amoxicilin 2-2-2-2 ab 1.5.24 für 7 Tage, verordnet am 25.4.24
+6)  Amoxicilin 1-0-2-0 beginnend am 1.5.24 morgens bis zum 7.5.24 abends, verordnet am 25.4.24
+7) Amoxicilin 1-0-0-0 ab 1.5.24 für 7 Tage, danach 3 Tage pausiert, und 2-0-1-0 für 10 Tage, verordnet am 25.4.24
+8) Amoxicilin 1-0-0-0 ab 1.5.24 für mindestens 7 Tage und maximal 10 Tage, verordnet am 25.4.24
+9) Amoxicilin 1-0-0-0 ab 1.5.24 für 7 Tage, danach 3 Tage auf 0 gesetzt, und 2-0-1-0 für 10 Tage, verordnet am 25.4.24
+
+Status-orientiert:
+
+10) Amoxicilin 1-0-0-0 ab 1.5.24 als Dauermedikation wird am 10.5.24 ausgesetzt / gestoppt.
