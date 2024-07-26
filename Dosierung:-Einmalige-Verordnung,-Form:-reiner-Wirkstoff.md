@@ -108,6 +108,52 @@ dosageInstruction.timing.event entspricht in diesem Fall dem Zeitpunkt von 'auth
 }
 ```
 
+## 1. Amoxicilin 500 mg verordnet am 25.4.24 um 14:37:41 Uhr einmalige Gabe am nächsten Tag morgens
+```json
+{
+    "resourceType": "MedicationRequest",
+    "medicationReference": {
+        "reference": "Medication/internal_id_of_fhir_object_of_medication_amoxicillin"
+    },
+    "status": "active",
+    "intent": "order",
+    "authoredOn": "2024-04-25T14:37:41+01:00",
+    "dosageInstruction": [{
+        "sequence": 1,
+        "asNeeded": "True",
+        "text": "Amoxicilin 500 mg verordnet am 25.4.24 um 14:37:41 Uhr einmalige Gabe am nächsten Tag morgens",
+        "route": {
+            "coding": [{
+                "code": "20053000",
+                "system": "http://standardterms.eqdm.eu",
+                "display": "Oral use"
+            }, {
+                "code": "26643006",
+                "system": "http://snomed.info/sct",
+                "display": "Oral route"
+            }]
+        },
+        "timing": {
+            "event": [
+                "2024-04-26"
+            ],
+            "repeat": {
+                "count": 1,
+                "when": ["CM"]
+            }},
+        "doseAndRate": {
+            "type": "ordered",
+            "doseQuantity": {
+                "value": "500",
+                "unit": "milligram",
+                "system": "http://unitsofmeasure.org",
+                "code": "mg"
+            }
+        }
+    }]
+}
+```
+
 ## 1. MedicationRequest: Amoxicillin 500 mg 4x täglich (bzw. 1-1-1-1) für 7 Tage ab 1.5.24
 
 Reiner Wirkstoff 500 mg wird 4 Mal täglich in derselben Dosis verordnet immer zu den 3 Hauptmahlzeiten und vor dem Schlafengehen.
@@ -366,15 +412,8 @@ MedicationRequest die hintereinander ausgeführt werden sollen, ergeben sich dur
 }
 ```
 
-
-[ ] Amoxicilin einmalig 2 Tabletten, verordnet am 25.4.24 (impliziert, sofortige Gabe)
-[ ] Amoxicilin täglich 2 Tabletten bzw. 20mg für 7 Tage, verordnet am 25.4.24 (impliziert, sofortige Gabe)
-[ ] Amoxicilin 2-2-2-2 ab 1.5.24 für 7 Tage, verordnet am 25.4.24
-6)  Amoxicilin 1-0-2-0 beginnend am 1.5.24 morgens bis zum 7.5.24 abends, verordnet am 25.4.24
-7) Amoxicilin 1-0-0-0 ab 1.5.24 für 7 Tage, danach 3 Tage pausiert, und 2-0-1-0 für 10 Tage, verordnet am 25.4.24
-8) Amoxicilin 1-0-0-0 ab 1.5.24 für mindestens 7 Tage und maximal 10 Tage, verordnet am 25.4.24
-9) Amoxicilin 1-0-0-0 ab 1.5.24 für 7 Tage, danach 3 Tage auf 0 gesetzt, und 2-0-1-0 für 10 Tage, verordnet am 25.4.24
-
-Status-orientiert:
-
-10) Amoxicilin 1-0-0-0 ab 1.5.24 als Dauermedikation wird am 10.5.24 ausgesetzt / gestoppt.
+**Todo**:
+## 1. Amoxicilin 1-0-0-0 ab 1.5.24 für 7 Tage, danach 3 Tage pausiert, und 2-0-1-0 für 10 Tage, verordnet am 25.4.24
+## 1. Amoxicilin 1-0-0-0 ab 1.5.24 für mindestens 7 Tage und maximal 10 Tage, verordnet am 25.4.24
+## 1. Amoxicilin 1-0-0-0 ab 1.5.24 für 7 Tage, danach 3 Tage auf 0 gesetzt, und 2-0-1-0 für 10 Tage, verordnet am 25.4.24
+## 1. Amoxicilin 1-0-0-0 ab 1.5.24 als Dauermedikation wird am 10.5.24 ausgesetzt / gestoppt.
