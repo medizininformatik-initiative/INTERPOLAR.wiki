@@ -20,6 +20,7 @@
 }
 ```
 
+
 ## 1. Amoxicilin 500 mg verordnet am 25.4.24 um 14:37:41 Uhr für eine einmalige sofortige Gabe
 dosageInstruction.timing.event entspricht in diesem Fall dem Zeitpunkt von 'authoredOn'. Weil in der MedicationRequest kein explizites Datum für die Gabe angegeben wurde.
 
@@ -210,7 +211,7 @@ Reiner Wirkstoff 500 mg wird 4 Mal täglich in derselben Dosis verordnet immer z
 }
 ```
 
-## 1. MedicationRequest: Amoxicillin 500 mg 4x täglich (2-1-1-1) für 7 Tage ab 1.5.24
+## 1. MedicationRequest: Amoxicillin 1000 mg 1x täglich 1 Dosis (bzw. 1-0-0-0)und Amoxicillin 500 mg 3x täglich (bzw. 0-1-1-1) für 7 Tage ab 1.5.24
 
 Entspricht dem gleichen wie Beispiel (1) nur morgens die doppelte Dosis, zu allen anderen Zeiten weiterhin die einfache Dosis.
 
@@ -229,7 +230,7 @@ Beachte:
     "intent": "order",
     "dosageInstruction": [{
             "sequence": 1, // Diese dosageInstruction wird mit allen anderen dosageInstruction der Sequenz 1 (sequence = 1) parallel ausgeführt
-            "text": "Amoxicillin 500 mg 3x täglich 1 Dosis (bzw. 0-1-1-1) für 7 Tage ab 1.5.24",
+            "text": "Amoxicillin 500 mg 3x täglich (bzw. 0-1-1-1) für 7 Tage ab 1.5.24",
             "route": {
                 "coding": [{
                         "code": "20053000",
@@ -354,7 +355,7 @@ MedicationRequest die hintereinander ausgeführt werden sollen, ergeben sich dur
                     "frequency": 4,
                     "period": 1,
                     "periodUnit": "d",
-                    "when": ["CM", "CD", "CV", "HS"]
+                    "when": ["CM", "CD", "CV", "HS"] // if "when" is defined, we assume that 'frequency', 'period' and 'periodunit' are neglectable.
                 }
             },
             "doseAndRate": {
@@ -411,9 +412,264 @@ MedicationRequest die hintereinander ausgeführt werden sollen, ergeben sich dur
     ]
 }
 ```
+## 1. Amoxicilin 500mg 1-0-0-0 ab 1.5.24 für 7 Tage, danach 3 Tage auf 0 gesetzt, und danach 2-0-1-0 für weitere 10 Tage, verordnet am 25.4.24
+
+Diese Pausierung ist von vornherein geplant in dem Dosierschema. Hier beginnt die erste Dosisintervall vom 1.5. bis zum 8.5. und dann beginnt das zweite Dosisintervall vom 11.5. für 10 Tage.
+
+```json
+{
+    "resourceType": "MedicationRequest",
+    "medicationReference": {
+        "reference": "Medication/internal_id_of_fhir_object_of_medication_amoxicillin"
+    },
+    "status": "active",
+    "intent": "order",
+    "dosageInstruction": [{
+            "sequence": 1,
+            "text": "Amoxicillin 500mg 1x täglich (1-0-0-0) für 7 Tage ab 1.5.24",
+            "route": {
+                "coding": [{
+                        "code": "20053000",
+                        "system": "http://standardterms.eqdm.eu",
+                        "display": "Oral use"
+                    }, {
+                        "code": "26643006",
+                        "system": "http://snomed.info/sct",
+                        "display": "Oral route"
+                    }
+                ]
+            },
+            "timing": {
+                "event": [
+                    "2024-05-01"
+                ],
+                "repeat": {
+                    "boundsDuration": {
+                        "value": 7,
+                        "unit": "Day",
+                        "system": "http://unitsofmeasure.org",
+                        "code": "d"
+                    },
+                    "when": ["CM"]
+                }
+            },
+            "doseAndRate": {
+                "type": "ordered",
+                "doseQuantity": {
+                    "value": "500",
+                    "unit": "milligram",
+                    "system": "http://unitsofmeasure.org",
+                    "code": "mg"
+                }
+            }
+        },{
+            "sequence": 2,
+            "text": "Amoxicillin 1000mg 1x täglich am Morgen für 10 Tage",
+            "route": {
+                "coding": [{
+                        "code": "20053000",
+                        "system": "http://standardterms.eqdm.eu",
+                        "display": "Oral use"
+                    }, {
+                        "code": "26643006",
+                        "system": "http://snomed.info/sct",
+                        "display": "Oral route"
+                    }
+                ]
+            },
+            "timing": {
+                "event": [
+                    "2024-05-11"
+                ],
+                "repeat": {
+                    "boundsDuration": {
+                        "value": 10,
+                        "unit": "Day",
+                        "system": "http://unitsofmeasure.org",
+                        "code": "d"
+                    },
+                    "when": ["CM"]
+                }
+            },
+            "doseAndRate": {
+                "type": "ordered",
+                "doseQuantity": {
+                    "value": "1000",
+                    "unit": "milligram",
+                    "system": "http://unitsofmeasure.org",
+                    "code": "mg"
+                }
+            }
+        },{
+            "sequence": 2,
+            "text": "Amoxicillin 500mg 1x täglich am Abend für 10 Tage",
+            "route": {
+                "coding": [{
+                        "code": "20053000",
+                        "system": "http://standardterms.eqdm.eu",
+                        "display": "Oral use"
+                    }, {
+                        "code": "26643006",
+                        "system": "http://snomed.info/sct",
+                        "display": "Oral route"
+                    }
+                ]
+            },
+            "timing": {
+                "event": [
+                    "2024-05-11"
+                ],
+                "repeat": {
+                    "boundsDuration": {
+                        "value": 10,
+                        "unit": "Day",
+                        "system": "http://unitsofmeasure.org",
+                        "code": "d"
+                    },
+                    "when": ["CM"]
+                }
+            },
+            "doseAndRate": {
+                "type": "ordered",
+                "doseQuantity": {
+                    "value": "500",
+                    "unit": "milligram",
+                    "system": "http://unitsofmeasure.org",
+                    "code": "mg"
+                }
+            }
+        },
+    ]
+}
+```
+
+## 1. Amoxicilin 500 mg 1-0-0-0 ab 1.5.24 für 21 Tage, danach 7 Tage pausiert. Wiederhole dieses Schema 6 mal.
+```json
+
+{
+    "resourceType": "MedicationRequest",
+    "medicationReference": {
+        "reference": "Medication/internal_id_of_fhir_object_of_medication_amoxicillin"
+    },
+    "status": "active",
+    "basedOn": {
+        "reference": "MedicationRequest/internal_id_of_fhir_object_of_medicationrequest_schema_amoxicillin"
+    },
+    "intent": "order",
+    "dosageInstruction": [{
+            "sequence": 1,
+            "text": "6 x Amoxicillin 500mg täglich für 21 Tage und danach 7 Tage Pause ab 1.5.24",
+            "route": {
+                "coding": [{
+                        "code": "20053000",
+                        "system": "http://standardterms.eqdm.eu",
+                        "display": "Oral use"
+                    }, {
+                        "code": "26643006",
+                        "system": "http://snomed.info/sct",
+                        "display": "Oral route"
+                    }
+                ]
+            },
+            "timing": {
+                "event": [
+                    "2024-05-01"
+                ],
+                "count": "6"
+            }
+        }]
+}
+
+{
+    "resourceType": "MedicationRequest",
+    "id" : "internal_id_of_fhir_object_of_medicationrequest_schema_amoxicillin",
+    "medicationReference": {
+        "reference": "Medication/internal_id_of_fhir_object_of_medication_amoxicillin"
+    },
+    "status": "active",
+    "intent": "order",
+    "dosageInstruction": [{
+            "sequence": 1,
+            "text": "Amoxicillin 500mg 21 Tage 1x täglich (1-0-0-0) ab 1.5.24",
+            "route": {
+                "coding": [{
+                        "code": "20053000",
+                        "system": "http://standardterms.eqdm.eu",
+                        "display": "Oral use"
+                    }, {
+                        "code": "26643006",
+                        "system": "http://snomed.info/sct",
+                        "display": "Oral route"
+                    }
+                ]
+            },
+            "timing": {
+                "event": [
+                    "2024-05-01"
+                ],
+                "repeat": {
+                    "boundsDuration": {
+                        "value": 21,
+                        "unit": "Day",
+                        "system": "http://unitsofmeasure.org",
+                        "code": "d"
+                    },
+                    "when": ["CM"]
+                }
+            },
+            "doseAndRate": {
+                "type": "ordered",
+                "doseQuantity": {
+                    "value": "500",
+                    "unit": "milligram",
+                    "system": "http://unitsofmeasure.org",
+                    "code": "mg"
+                }
+            }
+        },{
+            "sequence": 2,
+            "text": "Amoxicillin 7 Tage auf 0 (implizite Pause)",
+            "route": {
+                "coding": [{
+                        "code": "20053000",
+                        "system": "http://standardterms.eqdm.eu",
+                        "display": "Oral use"
+                    }, {
+                        "code": "26643006",
+                        "system": "http://snomed.info/sct",
+                        "display": "Oral route"
+                    }
+                ]
+            },
+            "timing": {
+                "repeat": {
+                    "boundsDuration": {
+                        "value": 7,
+                        "unit": "Day",
+                        "system": "http://unitsofmeasure.org",
+                        "code": "d"
+                    },
+                    "frequency": "0", // TODO: Check which option is better, frequency=0 or doseQuantiy.value = 0?
+                    "period" : "1",
+                    "periodUnit" : "d",
+                }
+            },
+            "doseAndRate": {
+                "type": "ordered",
+                "doseQuantity": {
+                    "value": "0",
+                    "unit": "milligram",
+                    "system": "http://unitsofmeasure.org",
+                    "code": "mg"
+                }
+            }
+        }]
+        }
+```
 
 **Todo**:
-## 1. Amoxicilin 1-0-0-0 ab 1.5.24 für 7 Tage, danach 3 Tage pausiert, und 2-0-1-0 für 10 Tage, verordnet am 25.4.24
 ## 1. Amoxicilin 1-0-0-0 ab 1.5.24 für mindestens 7 Tage und maximal 10 Tage, verordnet am 25.4.24
-## 1. Amoxicilin 1-0-0-0 ab 1.5.24 für 7 Tage, danach 3 Tage auf 0 gesetzt, und 2-0-1-0 für 10 Tage, verordnet am 25.4.24
+
+## 1. Amoxicilin 1-0-0-0 ab 1.5.24 für 21 Tage, danach 7 Tage pausiert, verordnet am 25.4.24. Dieses Dosierschema wiederholt sich 6 mal.
+
 ## 1. Amoxicilin 1-0-0-0 ab 1.5.24 als Dauermedikation wird am 10.5.24 ausgesetzt / gestoppt.
