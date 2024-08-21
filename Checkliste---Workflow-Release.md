@@ -5,3 +5,4 @@
 - [ ] Integrationstest(s) in Branch 'release'
 - [ ] Sind alle Tickets abgearbeitet und alle Integrationstests durchgelaufen, dann Branch 'release' in 'main' mergen
 - [ ] Release anlegen: Titel, Versions-Tag (wie oben), Target=main und Release Notes einfügen + generieren -> 'Publish Release' klicken
+- [ ] Meilenstein (siehe oben) schließen => close
