@@ -12,6 +12,12 @@ Um in Echtzeit eine Aussage darüber treffen können, welche Medikamente einen P
 
 ## Technische Fragen
 
+### Datenbank und Datenfluss
+
+**Wie ist die Datenbank aufgebaut und wie funktioniert der Datenfluss innerhalb der Datenbank?**
+
+Der Aufbau der Datenbank und der Datenfluss zur und von der Datenbank ist in der Datei [DB_description.md](https://github.com/medizininformatik-initiative/INTERPOLAR/blob/release/Postgres-cds_hub/DB_description.md) beschrieben.
+
 ### REDCap
 
 #### Ich erhalte Fehlermeldungen beim Build des REDCap-app Images: "No releases available for package "pecl.php.net/mcrypt" " oder eines anderen PHP-Moduls - was kann ich tun?
