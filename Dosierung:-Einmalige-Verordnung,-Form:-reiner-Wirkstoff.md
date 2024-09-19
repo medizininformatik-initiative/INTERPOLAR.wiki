@@ -749,15 +749,10 @@ Diese Pausierung ist von vornherein geplant in dem Dosierschema. Hier beginnt di
                 ]
             },
             "timing": {
-                "event": [
-                    "2024-05-01"
-                ],
                 "repeat": {
-                    "boundsDuration": {
-                        "value": 21,
-                        "unit": "Day",
-                        "system": "http://unitsofmeasure.org",
-                        "code": "d"
+                    "boundsPeriod": {
+                        "start": "2024-05-01",
+                        "end": "2024-05-22",
                     },
                     "when": ["CM"]
                 }
@@ -772,8 +767,8 @@ Diese Pausierung ist von vornherein geplant in dem Dosierschema. Hier beginnt di
                 }
             }
         }]
-    }
-
+    },
+    ...
     {
     "resourceType": "MedicationRequest",
     "id" : "internal_id_of_fhir_object_of_medicationrequest_schema_amoxicillin",
@@ -954,7 +949,7 @@ Diese Pausierung ist von vornherein geplant in dem Dosierschema. Hier beginnt di
                 }
             }
         }]
-        }
+    }
 ```
 
 
@@ -966,3 +961,12 @@ Diese Pausierung ist von vornherein geplant in dem Dosierschema. Hier beginnt di
 ## 1. Amoxicilin 1-0-0-0 ab 1.5.24 für 21 Tage, danach 7 Tage pausiert, verordnet am 25.4.24. Dieses Dosierschema wiederholt sich 6 mal.
 
 ## 1. Amoxicilin 1-0-0-0 ab 1.5.24 als Dauermedikation wird am 10.5.24 ausgesetzt / gestoppt.
+
+
+Vorschlag für Med.-Request-Verlinkung
+---
+- Start und Stopp der Medikationsverordnung
+- Pausierungen
+- Status-Change
+- Verlinkung auf Prior-Description
+---
