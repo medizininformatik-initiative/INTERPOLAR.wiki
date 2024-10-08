@@ -1,5 +1,6 @@
 ```json
 
+{
 "resourceType": "Medication",
     "meta": {
         "profile": [
