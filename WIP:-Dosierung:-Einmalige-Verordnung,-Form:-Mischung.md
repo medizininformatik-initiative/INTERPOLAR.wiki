@@ -1,61 +1,172 @@
-```json
 
+## Mischung
+
+```json
 {
-"resourceType": "Medication",
+    "resourceType": "Medication",
+    "id": "mii-exa-medikation-medication-rezeptur",
     "meta": {
-        "profile": [
+        "profile":  [
             "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/Medication"
         ]
     },
     "code": {
-        "coding": [
-            {
-                "code": "102184",
-                "system": "http://fhir.de/CodeSystem/meona/mid",
-                "display": "Vitamin B1-ratiopharm 50mg/ml Injektionslösung"
-            },
-            {
-                "code": "A11DA01",
-                "system": "http://fhir.de/CodeSystem/bfarm/atc",
-                "display": "Thiamin (Vitamin B1)"
-            }
-        ]
+        "text": "Infusion bestehend aus 85mg Doxorubicin aufgeloest zur Verabreichung in 250ml 5-%iger (50 mg/ml) Glucose-Infusionsloesung"
     },
     "form": {
-        "coding": [
+        "coding":  [
             {
-                "system": "http://standardterms.edqm.eu/",
-                "code": "10219000",
-                "display": "Tablet"
+                "code": "11210000",
+                "system": "http://standardterms.edqm.eu",
+                "display": "Solution for infusion"
             }
         ]
     },
-    "ingredient": [
+    "ingredient":  [
         {
+            "isActive": true,
             "itemCodeableConcept": {
-                "coding": [
+                "coding":  [
                     {
-                        "code": "A11DA01",
+                        "code": "L01DB01",
                         "system": "http://fhir.de/CodeSystem/bfarm/atc",
-                        "display": "Thiamin (Vitamin B1)"
+                        "display": "Doxorubicin"
                     }
                 ]
             },
             "strength": {
-                "numerator": {
-                    "value": 100,
-                    "code": "mg",
-                    "system": "http://unitsofmeasure.org/",
-                    "unit": "milligram"
-                },
                 "denominator": {
-                    "value": 2,
-                    "code": "ml",
-                    "system": "http://unitsofmeasure.org/",
+                    "value": 250,
+                    "code": "mL",
+                    "system": "http://unitsofmeasure.org",
                     "unit": "milliliter"
+                },
+                "numerator": {
+                    "value": 85,
+                    "code": "mg",
+                    "system": "http://unitsofmeasure.org",
+                    "unit": "mg"
                 }
             }
+        },
+        {
+            "isActive": true,
+            "itemReference": {
+                "reference": "Medication/mii-exa-medikation-medication-glucoseloesung"
+            }
         }
-    ]
+    ],
+    "status": "active"
+}
+```
+
+```json
+{
+    "resourceType": "Medication",
+    "id": "mii-exa-medikation-medication-glucoseloesung",
+    "meta": {
+        "profile":  [
+            "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/Medication"
+        ]
+    },
+    "code": {
+        "coding":  [
+            {
+                "code": "03705422",
+                "system": "http://fhir.de/CodeSystem/ifa/pzn",
+                "display": "Glucose 5% B.braun Ecoflac Plus"
+            },
+            {
+                "code": "V06DC01",
+                "system": "http://fhir.de/CodeSystem/bfarm/atc",
+                "display": "Glucose"
+            },
+            {
+                "code": "V06DC01",
+                "system": "http://www.whocc.no/atc",
+                "display": "glucose"
+            }
+        ]
+    },
+    "form": {
+        "coding":  [
+            {
+                "code": "11210000",
+                "system": "http://standardterms.edqm.eu",
+                "display": "Solution for infusion"
+            }
+        ]
+    },
+    "ingredient":  [
+        {
+            "isActive": true,
+            "itemCodeableConcept": {
+                "coding":  [
+                    {
+                        "code": "12829",
+                        "system": "http://fhir.de/CodeSystem/ask",
+                        "display": "Glucose"
+                    },
+                    {
+                        "code": "50-99-7",
+                        "system": "urn:oid:2.16.840.1.113883.6.61",
+                        "display": "Glucose"
+                    },
+                    {
+                        "code": "5SL0G7R0OK",
+                        "system": "http://fdasis.nlm.nih.gov",
+                        "display": "ANHYDROUS DEXTROSE"
+                    },
+                    {
+                        "code": "67079006",
+                        "system": "http://snomed.info/sct",
+                        "display": "Glucose (substance)"
+                    }
+                ]
+            },
+            "strength": {
+                "denominator": {
+                    "value": 1000,
+                    "code": "ml",
+                    "system": "http://unitsofmeasure.org",
+                    "unit": "ml"
+                },
+                "numerator": {
+                    "value": 50,
+                    "code": "g",
+                    "system": "http://unitsofmeasure.org",
+                    "unit": "g"
+                }
+            }
+        },
+        {
+            "isActive": false,
+            "itemCodeableConcept": {
+                "coding":  [
+                    {
+                        "code": "00343",
+                        "system": "http://fhir.de/CodeSystem/ask",
+                        "display": "Wasser für Injektionszwecke"
+                    },
+                    {
+                        "code": "7732-18-5",
+                        "system": "urn:oid:2.16.840.1.113883.6.61",
+                        "display": "WATER"
+                    },
+                    {
+                        "code": "059QF0KO0R",
+                        "system": "http://fdasis.nlm.nih.gov",
+                        "display": "WATER"
+                    },
+                    {
+                        "code": "11713004",
+                        "system": "http://snomed.info/sct",
+                        "display": "Water (substance)"
+                    }
+                ]
+            }
+        }
+    ],
+    "status": "active"
 }
 ```

@@ -1,4 +1,4 @@
-## Medication: reiner Wirkstoff "Amoxicillin"
+## Medication: reiner Wirkstoff "Amoxicillin" mit mg-Dosierung
 
 ```json
 {
@@ -213,7 +213,6 @@ Reiner Wirkstoff 500 mg wird 4 Mal täglich in derselben Dosis verordnet immer z
 }
 ```
 
-<<<<<<< HEAD
 ### Variante 2
 
 ```json
@@ -263,10 +262,7 @@ Reiner Wirkstoff 500 mg wird 4 Mal täglich in derselben Dosis verordnet immer z
 }
 ```
 
-## 1. MedicationRequest: Amoxicillin 1000 mg 1x täglich 1 Dosis (bzw. 1-0-0-0)und Amoxicillin 500 mg 3x täglich (bzw. 0-1-1-1) für 7 Tage ab 1.5.24
-=======
 ## 5. MedicationRequest: Amoxicillin 1000 mg 1x täglich 1 Dosis (bzw. 1-0-0-0)und Amoxicillin 500 mg 3x täglich (bzw. 0-1-1-1) für 7 Tage ab 1.5.24
->>>>>>> 3dcf90286e5c658a437eb4fa638906dba24d4b49
 
 Entspricht dem gleichen wie Beispiel (1) nur morgens die doppelte Dosis, zu allen anderen Zeiten weiterhin die einfache Dosis.
 
@@ -598,15 +594,11 @@ Diese Pausierung ist von vornherein geplant in dem Dosierschema. Hier beginnt di
 }
 ```
 
-<<<<<<< HEAD
-## 1. Amoxicilin 500 mg 1-0-0-0 ab 1.5.24 für 21 Tage, danach 7 Tage pausiert. Wiederhole dieses Schema 6 mal.
+## 8. Amoxicilin 500 mg 1-0-0-0 ab 1.5.24 für 21 Tage, danach 7 Tage pausiert. Wiederhole dieses Schema 6 mal.
 
-### Variante 1 Medication Request (6x wiederholend) verweist auf 1 MedicationRequest m. Dosierschema
+### Variante 1 (deprecated) Medication Request (6x wiederholend) verweist auf 1 MedicationRequest m. Dosierschema
 - "deprecated": unklar, ob count = 6 auf basedOn referenziert
 
-=======
-## 8. Amoxicilin 500 mg 1-0-0-0 ab 1.5.24 für 21 Tage, danach 7 Tage pausiert. Wiederhole dieses Schema 6 mal.
->>>>>>> 3dcf90286e5c658a437eb4fa638906dba24d4b49
 ```json
 
 {
@@ -964,13 +956,12 @@ Diese Pausierung ist von vornherein geplant in dem Dosierschema. Hier beginnt di
 
 
 **Todo**:
+
 ## 9. Amoxicilin 1-0-0-0 ab 1.5.24 für mindestens 7 Tage und maximal 10 Tage, verordnet am 25.4.24
 
 ## 10. Amoxicilin 1-0-0-0 ab 1.5.24 für 21 Tage, danach 7 Tage pausiert, verordnet am 25.4.24. Dieses Dosierschema wiederholt sich 6 mal.
 
-<<<<<<< HEAD
-## 1. Amoxicilin 1-0-0-0 ab 1.5.24 als Dauermedikation wird am 10.5.24 ausgesetzt / gestoppt.
-
+## 11. Amoxicilin 1-0-0-0 ab 1.5.24 als Dauermedikation wird am 10.5.24 ausgesetzt / gestoppt.
 
 Vorschlag für Med.-Request-Verlinkung
 ---
@@ -979,6 +970,4 @@ Vorschlag für Med.-Request-Verlinkung
 - Status-Change
 - Verlinkung auf Prior-Description
 ---
-=======
-## 11. Amoxicilin 1-0-0-0 ab 1.5.24 als Dauermedikation wird am 10.5.24 ausgesetzt / gestoppt.
->>>>>>> 3dcf90286e5c658a437eb4fa638906dba24d4b49
+## 12. Amoxicilin 1-0-0-0 ab 1.5.24 als Dauermedikation wird am 10.5.24 ausgesetzt / gestoppt.
