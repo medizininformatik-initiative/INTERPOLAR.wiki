@@ -1,5 +1,5 @@
 
-## Mischung
+## Mischungen
 
 ```json
 {
@@ -34,26 +34,24 @@
                     }
                 ]
             },
-            "strength": {
-                "denominator": {
-                    "value": 250,
-                    "code": "mL",
-                    "system": "http://unitsofmeasure.org",
-                    "unit": "milliliter"
-                },
-                "numerator": {
+            "strengthQuantity": {
                     "value": 85,
                     "code": "mg",
                     "system": "http://unitsofmeasure.org",
                     "unit": "mg"
                 }
-            }
         },
         {
             "isActive": true,
             "itemReference": {
                 "reference": "Medication/mii-exa-medikation-medication-glucoseloesung"
-            }
+            },
+            "strengthQuantity": {
+                    "value": 250,
+                    "code": "mL",
+                    "system": "http://unitsofmeasure.org",
+                    "unit": "milliliter"
+            },
         }
     ],
     "status": "active"
