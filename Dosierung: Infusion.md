@@ -1,2 +1,0 @@
-## Infusion eines Flüssigarzneimittels intravenös
-

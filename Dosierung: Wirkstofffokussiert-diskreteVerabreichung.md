@@ -1,25 +1,62 @@
 ## Medication: reiner Wirkstoff "Amoxicillin" mit mg-Dosierung
 
+Wir geben für einen Wirkstoff explizit an: 1mg aktive Bestandteil (Wirkbestandteil) sind in 1mg Stoff enthalten.
+
 ```json
 {
     "resourceType": "Medication",
     "id": "internal_id_of_fhir_object_of_medication_amoxicilin",
     "meta": {
-        "profile": [
+        "profile":  [
             "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/Medication"
         ]
     },
     "code": {
-        "coding": [{
+        "coding":  [
+            {
                 "system": "http://fhir.de/CodeSystem/bfarm/atc",
                 "code": "J01CA04",
                 "display": "Amoxicillin"
             }
         ]
-    }
+    },
+    "ingredient":  [
+        {
+            "isActive": true,
+            "itemCodeableConcept": {
+                "coding":  [
+                    {
+                        "code": "8935",
+                        "system": "http://fhir.de/CodeSystem/ask",
+                        "display": "Amoxicillin"
+                    },
+                    {
+                        "code": "9EM05410Q9",
+                        "system": "http://fdasis.nlm.nih.gov",
+                        "display": "Amoxicillin"
+                    }
+                ]
+            },
+            "strength": {
+                "numerator": {
+                    "value": 1,
+                    "code": "mg",
+                    "system": "http://unitsofmeasure.org",
+                    "unit": "milligram"
+                },
+                "denominator": {
+                    "value": 1,
+                    "code": "mg",
+                    "system": "http://unitsofmeasure.org",
+                    "unit": "milligram"
+                }
+            }
+        }
+    ]
 }
 ```
 
+#TODO: Kodierung des Wirkstoffs mit seinen Ingredients. Unser Vorschlag ist die explizite Angabe innerhalb der Medikation als Ingredient.
 
 ## 1. Amoxicilin 500 mg verordnet am 25.4.24 um 14:37:41 Uhr für eine einmalige sofortige Gabe
 dosageInstruction.timing.event entspricht in diesem Fall dem Zeitpunkt von 'authoredOn'. Weil in der MedicationRequest kein explizites Datum für die Gabe angegeben wurde.

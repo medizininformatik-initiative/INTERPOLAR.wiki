@@ -48,6 +48,7 @@
     },
     "ingredient":  [
         {
+            "isActive": true,
             "itemCodeableConcept": {
                 "coding":  [
                     {
@@ -75,8 +76,6 @@
     ]
 }
 ```
-
-
 
 ## 1. Amoxicilin 1 Tabl verordnet am 25.4.24 um 14:37:41 Uhr für eine einmalige sofortige Gabe
 dosageInstruction.timing.event entspricht in diesem Fall dem Zeitpunkt von 'authoredOn'. Weil in der MedicationRequest kein explizites Datum für die Gabe angegeben wurde.
