@@ -159,3 +159,8 @@ RUN apt-get clean && \
         apt-get autoremove -yq && \
         rm -rf /var/lib/apt/lists/* /tmp/* /var/tmp/*
 ```
+
+### db2frontend
+
+#### Was kann ich tun, wenn der Fehler "Error in db2frontend::importDB2Redcap() : 1 assertions failed" auftritt?
+Dieser Fehler tritt auf, wenn bei der [Installation von REDCap](https://medizininformatik-initiative.github.io/INTERPOLAR/REDCap-app/html/) der Parameter "Delimiter for CSV file downloads" zu ";" (Semicolon) geändert wird. Bitte diesen Parameter auf dem voreingestellten Wert "," (Komma) belassen. Siehe Ticket #346.
