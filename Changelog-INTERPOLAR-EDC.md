@@ -1,0 +1,23 @@
+Kommt es zu Änderungen bei den Erfassungsbögen (REDCap, Frontend), sollte folgendes beachtet werden:
+* Neue Felder kommen hinzu, bisherige bleiben erhalten; es werden keine Felder gelöscht
+* neue Felder anlegen, wenn
+   * sich die Bedeutung bzw. der Inhalt ändert; Benennung: feldA -> feldA_01
+   * sich ValueSets ändern, z.B. statt m|w -> m|w|o
+* cds_hub DB muss entspr. angepasst werden, dh. neue Felder muss doch auch vorhanden sein
+* Es muss dokumentiert werden, wann welche Änderung gemacht wurde und welche Auswirkungen dies auf Auswertungen hat sowie welche Maßnahmen ggf. ergriffen werden müssen, damit eine Auswertung möglich bleibt.
+
+Änderungen an den Erfassungsbögen (REDCap) werden auf dieser Seite dokumentiert.
+Zudem sind die Versionen der REDCap-Fragebögen (Instrumente) im [MII SharePoint](https://tmfev.sharepoint.com/:f:/r/sites/tmf/mi-i/Modul3Projekte/INTERPOLAR/5_Referenzarchitektur/eDataCapture?csf=1&web=1&e=abNff8) abzulegen bzw. einsehbar.
+Darauf folgende Änderungen an der INTERPOLAR Datenbank sind in der Änderungsverfolgung im Github nachvollziehbar, z.B. für die [Frontend-Tabellen](https://github.com/medizininformatik-initiative/INTERPOLAR/blob/main/Postgres-cds_hub/init/43_cre_table_frontend_log.sql).
+Es sollten hier zudem die folgenden Angaben gemacht werden:
+* Datum
+* Author / Person, die die Änderung gemacht hat
+* betroffene Felder
+* Beschreibung inkl. Begründung und Hinweisen zu den Änderungen sowie wie damit z.B. bei Auswertungen verfahren werden soll. \
+  Beispiel: "_Das ValueSet für das Feld 'Geschlecht' (Field name: pat_geschlecht) wurde von 'männlich | weiblich | unbekannt' in 'männlich | weiblich | andere | unbekannt' geändert. Bei Auswertungen sollen die Codes 'unbekannt' und 'andere' zu 'unbekannt' zusammengefasst werden._"
+
+
+| Datum | Author | betroffene Felder | Beschreibung |
+| --- | --- | --- | --- |
+| _neuer Eintrag_ |  |  |  |
+| 30.09.2024 | MB | alle Felder | initiale Version |
