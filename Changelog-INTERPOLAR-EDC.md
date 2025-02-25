@@ -12,13 +12,13 @@ Kommt es zu Änderungen bei den Erfassungsbögen (REDCap, Frontend), sollte folg
 Änderungen an den Erfassungsbögen (REDCap) werden auf dieser Seite dokumentiert.
 Zudem sind die Versionen der REDCap-Fragebögen (Instrumente) im [MII SharePoint](https://tmfev.sharepoint.com/:f:/r/sites/tmf/mi-i/Modul3Projekte/INTERPOLAR/5_Referenzarchitektur/eDataCapture?csf=1&web=1&e=abNff8) abzulegen bzw. einsehbar.
 Darauf folgende Änderungen an der INTERPOLAR Datenbank sind in der Änderungsverfolgung im Github nachvollziehbar, z.B. für die [Frontend-Tabellen](https://github.com/medizininformatik-initiative/INTERPOLAR/blob/main/Postgres-cds_hub/init/43_cre_table_frontend_log.sql).
+
 Es sollen tabellarisch die folgenden Angaben gemacht werden:
 * Datum
 * Author / Person, die die Änderung gemacht hat
 * betroffene Felder
 * Beschreibung inkl. Begründung und Hinweisen zu den Änderungen sowie wie damit z.B. bei Auswertungen verfahren werden soll. \
   Beispiel: "_Das ValueSet für das Feld 'Geschlecht' (Field name: pat_geschlecht) wurde von 'männlich | weiblich | unbekannt' in 'männlich | weiblich | andere | unbekannt' geändert. Bei Auswertungen sollen die Codes 'unbekannt' und 'andere' zu 'unbekannt' zusammengefasst werden._"
-
 
 | Datum | Author | betroffene Felder | Beschreibung |
 | --- | --- | --- | --- |
