@@ -19,8 +19,9 @@ Es sollen tabellarisch die folgenden Angaben gemacht werden:
 * betroffene Felder
 * Beschreibung inkl. Begründung und Hinweisen zu den Änderungen sowie wie damit z.B. bei Auswertungen verfahren werden soll. \
   Beispiel: "_Das ValueSet für das Feld 'Geschlecht' (Field name: pat_geschlecht) wurde von 'männlich | weiblich | unbekannt' in 'männlich | weiblich | andere | unbekannt' geändert. Bei Auswertungen sollen die Codes 'unbekannt' und 'andere' zu 'unbekannt' zusammengefasst werden._"
+* Test: Ist ein Test (Daten-Export eines bisherigen Projektes und Import in ein neues Projekt) erfolgt?
 
-| Datum | Author | betroffene Felder | Beschreibung |
-| --- | --- | --- | --- |
+| Datum | Author | betroffene Felder | Beschreibung | Test 
+| --- | --- | --- | --- | --- |
 | _neuer Eintrag_ |  |  |  |
-| 30.09.2024 | MB | alle Felder | initiale Version |
+| 30.09.2024 | MB | alle Felder | initiale Version | Test ist erfolgt |
