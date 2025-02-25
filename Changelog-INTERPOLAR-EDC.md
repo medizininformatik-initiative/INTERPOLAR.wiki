@@ -1,9 +1,12 @@
 Kommt es zu Änderungen bei den Erfassungsbögen (REDCap, Frontend), sollte folgendes beachtet werden:
 * Neue Felder kommen hinzu, bisherige bleiben erhalten; es werden keine Felder gelöscht
 * neue Felder anlegen, wenn
-   * sich die Bedeutung bzw. der Inhalt ändert; Benennung: feldA -> feldA_01
+   * sich die Bedeutung bzw. der Inhalt ändert
    * sich ValueSets ändern, z.B. statt m|w -> m|w|o
-* cds_hub DB muss entspr. angepasst werden, dh. neue Felder muss doch auch vorhanden sein
+* ein geändertes Feld sollte mit einem Suffix versehen werden: feldA -> feldA_01
+   * feldA bleibt erhalten, wird aber nicht mehr befüllt bzw. verwendet
+   * feldA_01 wird anstelle von feldA befüllt bzw. verwendet
+* cds_hub DB muss entspr. angepasst werden, dh. neue Felder müssen dort angelegt werden (SQL-Scripte)
 * Es muss dokumentiert werden, wann welche Änderung gemacht wurde und welche Auswirkungen dies auf Auswertungen hat sowie welche Maßnahmen ggf. ergriffen werden müssen, damit eine Auswertung möglich bleibt.
 
 Änderungen an den Erfassungsbögen (REDCap) werden auf dieser Seite dokumentiert.
