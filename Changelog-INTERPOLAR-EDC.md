@@ -26,7 +26,9 @@ Es sollen tabellarisch die folgenden Angaben gemacht werden:
 | _neuer Eintrag_ |  |  |  |
 | 30.09.2024 | MvB | alle Felder | initiale Version | Test ist erfolgt |
 | 17.03.2025 | MvB | mrp_ip_klasse | initiale Version stillgelegt (@HIDDEN), da sich die Ausprägung der Interpolarklassen geändert hat | Test ist nicht erfolgt |
-| 17.03.2025 | MvB | mrp_ip_klasse_01 | neue Version von mrp_ip_klasse mit Ausprägungen: 1, Drug-Drug; 2, Drug-Disease; 3, Drug-Niereninsuffizienz | Test ist nicht erfolgt |
+| 17.03.2025 | MvB | mrp_ip_klasse_01 | neue Version von mrp_ip_klasse mit Ausprägungen: 1, Drug-Drug
+ 2, Drug-Disease 
+3, Drug-Niereninsuffizienz | Test ist nicht erfolgt |
 | 17.03.2025 | MvB | mrp_ip_klasse_labor | initiale Version stillgelegt (@HIDDEN), da sich betreffende Interpolarklassen geändert hat | Test ist nicht erfolgt |
  17.03.2025 | MvB | mrp_ip_klasse_nieren_insuf | neue Version von mrp_ip_klasse_labor mit Ausprägungen: 1, 60-89 ml/min/1,73m²; 2, 45-59 ml/min/1,73m²; 3, 30-44 ml/min/1,73m²; 4, 15-29 ml/min/1,73m²; 5, <15 ml/min/1,73m² und/oder Nierenersatzverfahren. Es wurde eine neuen Variable gewählt, da hier ein anderes Konstrukt abgebildet wird, als zuvor. Bei Auswertung würden wahrscheinlich Eingaben aus veraltetem Item hinsichtlich vorliegender Niereninsuffizienz aggregiert werden. | Test ist nicht erfolgt |
 | 17.03.2025 | MvB | ret_ip_klasse | initiale Version stillgelegt (@HIDDEN), da sich die Ausprägung der Interpolarklassen geändert hat | Test ist nicht erfolgt |
