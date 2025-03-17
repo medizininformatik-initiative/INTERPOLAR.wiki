@@ -24,4 +24,5 @@ Es sollen tabellarisch die folgenden Angaben gemacht werden:
 | Datum | Author | betroffene Felder | Beschreibung | Test 
 | --- | --- | --- | --- | --- |
 | _neuer Eintrag_ |  |  |  |
-| 30.09.2024 | MB | alle Felder | initiale Version | Test ist erfolgt |
+| 30.09.2024 | MvB | alle Felder | initiale Version | Test ist erfolgt |
+| 17.03.2025 | MvB | mrp_ip_klasse | initiale Version stillgelegt (@HIDDEN), da sich das Valueset der Interpolarklassen geändert hat | Test ist nicht erfolgt |
