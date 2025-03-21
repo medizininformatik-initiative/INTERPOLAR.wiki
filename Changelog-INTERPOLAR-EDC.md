@@ -25,7 +25,7 @@ Es sollen tabellarisch die folgenden Angaben gemacht werden:
 | --- | --- | --- | --- | --- |
 | _neuer Eintrag_ |  |  |  |
 | 30.09.2024 | MvB | alle Felder | Initiale Version | Test ist erfolgt |
-| Nov 2024 | MvB | meda_leber_insuf | Neue Version von <em>fall_leber_insuf</em>,<br> Konstrukt soll zeitlich besser eingeordnet werden,<br> Zeitpunkt betreffender Medikationsanalyse, <br> Daten von <em>fall_leber_insuf</em> auf <em>meda_leber_insuf</em> migrieren | Test ist nicht erfolgt |
+| Nov 2024 | MvB | meda_leber_insuf | Neue Version von <strong>fall_leber_insuf</strong>,<br> Konstrukt soll zeitlich besser eingeordnet werden,<br> Zeitpunkt betreffender Medikationsanalyse, <br> Daten von <em>fall_leber_insuf</em> auf <em>meda_leber_insuf</em> migrieren | Test ist nicht erfolgt |
 | Nov 2024 | MvB | meda_leber_insuf_ausmass | Neue Version von <em>fall_leber_insuf_ausmass</em>,<br>  Konstrukt soll zeitlich besser eingeordnet werden, Zeitpunkt betreffender Medikationsanalyse,<br>  Daten von <em>fall_leber_insuf_ausmass</em> auf <em>meda_leber_insuf_ausmass</em> migrieren | Test ist nicht erfolgt |
 | Nov 2024 | MvB | meda_nieren_insuf_chron | Neue Version von <em>fall_nieren_insuf_chron</em>,<br>  Konstrukt soll zeitlich besser eingeordnet werden, Zeitpunkt betreffender Medikationsanalyse,<br>  Daten von <em>fall_nieren_insuf_chron</em> auf <em>meda_nieren_insuf_chron</em> migrieren | Test ist nicht erfolgt |
 | Nov 2024 | MvB | meda_nieren_insuf_dialysev | Neue Version von <em>fall_nieren_insuf_dialysev,<br>  Konstrukt soll zeitlich besser eingeordnet werden, Zeitpunkt betreffender Medikationsanalyse,<br>  Daten von <em>fall_nieren_insuf_dialysev</em> auf <em>meda_nieren_insuf_dialysev</em> migrieren | Test ist nicht erfolgt |
