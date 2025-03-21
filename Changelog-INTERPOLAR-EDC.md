@@ -25,6 +25,11 @@ Es sollen tabellarisch die folgenden Angaben gemacht werden:
 | --- | --- | --- | --- | --- |
 | _neuer Eintrag_ |  |  |  |
 | 30.09.2024 | MvB | alle Felder | Initiale Version | Test ist erfolgt |
+| Nov 2024 | MvB | meda_leber_insuf | Neue Version von fall_leber_insuf, Konstrukt soll zeitlich besser eingeordnet werden, Zeitpunkt betreffender Medikationsanalyse, Daten von fall_leber_insuf auf meda_leber_insuf migrieren | Test ist nicht erfolgt |
+| Nov 2024 | MvB | meda_leber_insuf_ausmass | Neue Version von fall_leber_insuf_ausmass, Konstrukt soll zeitlich besser eingeordnet werden, Zeitpunkt betreffender Medikationsanalyse, Daten von fall_leber_insuf_ausmass auf meda_leber_insuf_ausmass migrieren | Test ist nicht erfolgt |
+| Nov 2024 | MvB | meda_nieren_insuf_chron | Neue Version von fall_nieren_insuf_chron, Konstrukt soll zeitlich besser eingeordnet werden, Zeitpunkt betreffender Medikationsanalyse, Daten von fall_nieren_insuf_chron auf meda_nieren_insuf_chron migrieren | Test ist nicht erfolgt |
+| Nov 2024 | MvB | meda_nieren_insuf_dialysev | Neue Version von fall_nieren_insuf_dialysev, Konstrukt soll zeitlich besser eingeordnet werden, Zeitpunkt betreffender Medikationsanalyse, Daten von fall_nieren_insuf_dialysev auf meda_nieren_insuf_dialysev migrieren | Test ist nicht erfolgt |
+| Nov 2024 | MvB | meda_schwanger_mo | Neue Version von fall_schwanger_mo, Konstrukt soll zeitlich besser eingeordnet werden, Zeitpunkt betreffender Medikationsanalyse, Daten von fall_schwanger_mo auf meda_schwanger_mo migrieren | Test ist nicht erfolgt |
 | 17.03.2025 | MvB | mrp_ip_klasse | Initiale Version stillgelegt (@HIDDEN), da sich die Ausprägung der Interpolarklassen geändert hat. | Test ist nicht erfolgt |
 | 17.03.2025 | MvB | mrp_ip_klasse_01 | neue Version von mrp_ip_klasse mit Ausprägungen:<br> 1, Drug-Drug <br> 2, Drug-Disease <br> 3, Drug-Niereninsuffizienz | Test ist nicht erfolgt |
 | 17.03.2025 | MvB | mrp_ip_klasse_labor | initiale Version stillgelegt (@HIDDEN), da sich betreffende Interpolarklassen geändert hat | Test ist nicht erfolgt |
@@ -33,3 +38,5 @@ Es sollen tabellarisch die folgenden Angaben gemacht werden:
 | 17.03.2025 | MvB | ret_ip_klasse_01 | Neue Version von ret_ip_klasse mit Ausprägungen:<br> 1, Drug-Drug <br> 2, Drug-Disease <br> 3, Drug-Niereninsuffizienz | Test ist nicht erfolgt |
 | 17.03.2025 | MvB | ret_ip_klasse_labor | Initiale Version stillgelegt (@HIDDEN), da sich betreffende Interpolarklassen geändert hat. | Test ist nicht erfolgt |
 | 17.03.2025 | MvB | ret_ip_klasse_nieren_insuf | Neue Version von ret_ip_klasse_labor mit Ausprägungen: <br> 1, 60-89 ml/min/1,73m²<br> 2, 45-59 ml/min/1,73m² <br> 3, 30-44 ml/min/1,73m² <br> 4, 15-29 ml/min/1,73m² <br> 5, <15 ml/min/1,73m² und/oder Nierenersatzverfahren. <br>Es wurde eine neuen Variable gewählt, da hier ein anderes Konstrukt abgebildet wird, als zuvor. Bei Auswertung würden wahrscheinlich Eingaben aus veraltetem Item hinsichtlich vorliegender Niereninsuffizienz aggregiert werden. | Test ist nicht erfolgt |
+| 17.03.2025 | MvB | meda_fe_id | Ursprünglich falsch benannt, aufgrund der Datenbankstruktur müssen Daten auf medikationsanalyse_fe_id migriert werden | Test ist nicht erfolgt |
+
