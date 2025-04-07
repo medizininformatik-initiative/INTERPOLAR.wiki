@@ -10,33 +10,34 @@ Kommt es zu Änderungen bei den Erfassungsbögen (REDCap, Frontend), sollte folg
 * Es muss dokumentiert werden, wann welche Änderung gemacht wurde und welche Auswirkungen dies auf Auswertungen hat sowie welche Maßnahmen ggf. ergriffen werden müssen, damit eine Auswertung möglich bleibt.
 
 Änderungen an den Erfassungsbögen (REDCap) werden auf dieser Seite dokumentiert.
-Zudem sind die Versionen der REDCap-Fragebögen (Instrumente) im [MII SharePoint](https://tmfev.sharepoint.com/:f:/r/sites/tmf/mi-i/Modul3Projekte/INTERPOLAR/5_Referenzarchitektur/eDataCapture?csf=1&web=1&e=abNff8) abzulegen bzw. einsehbar.
+Zudem sind die Versionen der REDCap-Fragebögen (Instrumente) im [MII SharePoint](https://tmfev.sharepoint.com/:f:/r/sites/tmf/mi-i/Modul3Projekte/INTERPOLAR/5_Referenzarchitektur/eDataCapture?csf=1&web=1&e=abNff8) abzulegen bzw. einsehbar. Bei werden Projekt-Dateien, die passend zu einem Release sind, umbenannt - es wird die Versionsnummer (z.B. "_v0.2.9") an die Datei angehängt.
 Darauf folgende Änderungen an der INTERPOLAR Datenbank sind in der Änderungsverfolgung im Github nachvollziehbar, z.B. für die [Frontend-Tabellen](https://github.com/medizininformatik-initiative/INTERPOLAR/blob/main/Postgres-cds_hub/init/43_cre_table_frontend_log.sql).
 
 Es sollen tabellarisch die folgenden Angaben gemacht werden:
 * Datum
+* Version
 * Author / Person, die die Änderung gemacht hat
 * betroffene Felder
 * Beschreibung inkl. Begründung und Hinweisen zu den Änderungen sowie wie damit z.B. bei Auswertungen verfahren werden soll. \
   Beispiel: "_Das ValueSet für das Feld 'Geschlecht' (Field name: pat_geschlecht) wurde von 'männlich | weiblich | unbekannt' in 'männlich | weiblich | andere | unbekannt' geändert. Bei Auswertungen sollen die Codes 'unbekannt' und 'andere' zu 'unbekannt' zusammengefasst werden._"
 * Test: Ist ein Test (Daten-Export eines bisherigen Projektes und Import in ein neues Projekt) erfolgt?
 
-| Datum | Author | betroffene Felder | Beschreibung | Test 
-| --- | --- | --- | --- | --- |
+| Datum | Version | Author | betroffene Felder | Beschreibung | Test 
+| --- | --- | --- | --- | --- | --- |
 | _neuer Eintrag_ |  |  |  |
-| 30.09.2024 | MvB | alle Felder | Initiale Version | Test ist erfolgt |
-| Nov 2024 | MvB | meda_leber_insuf | Neue Version von <strong>fall_leber_insuf</strong>,<br> Konstrukt soll zeitlich besser eingeordnet werden,<br> Zeitpunkt betreffender Medikationsanalyse, <br> Daten von <strong>fall_leber_insuf</strong> auf <strong>meda_leber_insuf</strong> migrieren | Test ist nicht erfolgt |
-| Nov 2024 | MvB | meda_leber_insuf_ausmass | Neue Version von <strong>fall_leber_insuf_ausmass</strong>,<br>  Konstrukt soll zeitlich besser eingeordnet werden, Zeitpunkt betreffender Medikationsanalyse,<br>  Daten von <strong>fall_leber_insuf_ausmass</strong> auf <strong>meda_leber_insuf_ausmass</strong> migrieren | Test ist nicht erfolgt |
-| Nov 2024 | MvB | meda_nieren_insuf_chron | Neue Version von <strong>fall_nieren_insuf_chron</strong>,<br>  Konstrukt soll zeitlich besser eingeordnet werden, Zeitpunkt betreffender Medikationsanalyse,<br>  Daten von <strong>fall_nieren_insuf_chron</strong> auf <strong>meda_nieren_insuf_chron</strong> migrieren | Test ist nicht erfolgt |
-| Nov 2024 | MvB | meda_nieren_insuf_dialysev | Neue Version von <strong>fall_nieren_insuf_dialysev</strong> ,<br>  Konstrukt soll zeitlich besser eingeordnet werden, Zeitpunkt betreffender Medikationsanalyse,<br>  Daten von <strong>fall_nieren_insuf_dialysev</strong> auf <strong>meda_nieren_insuf_dialysev</strong> migrieren | Test ist nicht erfolgt |
-| Nov 2024 | MvB | meda_schwanger_mo | Neue Version von <strong>fall_schwanger_mo</strong>,<br>  Konstrukt soll zeitlich besser eingeordnet werden, Zeitpunkt betreffender Medikationsanalyse,<br>  Daten von <strong>fall_schwanger_mo</strong> auf <strong>meda_schwanger_mo</strong> migrieren | Test ist nicht erfolgt |
-| 17.03.2025 | MvB | mrp_ip_klasse | Initiale Version stillgelegt (@HIDDEN), da sich die Ausprägung der Interpolarklassen geändert hat. | Test ist nicht erfolgt |
-| 17.03.2025 | MvB | mrp_ip_klasse_01 | neue Version von <em>mrp_ip_klasse</em> mit Ausprägungen:<br> 1, Drug-Drug <br> 2, Drug-Disease <br> 3, Drug-Niereninsuffizienz | Test ist nicht erfolgt |
-| 17.03.2025 | MvB | mrp_ip_klasse_labor | initiale Version stillgelegt (@HIDDEN), da sich betreffende Interpolarklassen geändert hat | Test ist nicht erfolgt |
-| 17.03.2025 | MvB | mrp_ip_klasse_nieren_insuf | Neue Version von <strong>mrp_ip_klasse_labor</strong> mit Ausprägungen: <br> 1, 60-89 ml/min/1,73m²<br> 2, 45-59 ml/min/1,73m² <br> 3, 30-44 ml/min/1,73m² <br> 4, 15-29 ml/min/1,73m² <br> 5, <15 ml/min/1,73m² und/oder Nierenersatzverfahren. <br> Es wurde eine neuen Variable gewählt, da hier ein anderes Konstrukt abgebildet wird, als zuvor. Bei Auswertung würden wahrscheinlich Eingaben aus veraltetem Item hinsichtlich vorliegender Niereninsuffizienz aggregiert werden. | Test ist nicht erfolgt |
-| 17.03.2025 | MvB | ret_ip_klasse | Initiale Version stillgelegt (@HIDDEN), da sich die Ausprägung der Interpolarklassen geändert hat. | Test ist nicht erfolgt |
-| 17.03.2025 | MvB | ret_ip_klasse_01 | Neue Version von <strong>ret_ip_klasse</strong> mit Ausprägungen:<br> 1, Drug-Drug <br> 2, Drug-Disease <br> 3, Drug-Niereninsuffizienz | Test ist nicht erfolgt |
-| 17.03.2025 | MvB | ret_ip_klasse_labor | Initiale Version stillgelegt (@HIDDEN), da sich betreffende Interpolarklassen geändert hat. | Test ist nicht erfolgt |
-| 17.03.2025 | MvB | ret_ip_klasse_nieren_insuf | Neue Version von <strong>ret_ip_klasse_labor</strong> mit Ausprägungen: <br> 1, 60-89 ml/min/1,73m²<br> 2, 45-59 ml/min/1,73m² <br> 3, 30-44 ml/min/1,73m² <br> 4, 15-29 ml/min/1,73m² <br> 5, <15 ml/min/1,73m² und/oder Nierenersatzverfahren. <br>Es wurde eine neuen Variable gewählt, da hier ein anderes Konstrukt abgebildet wird, als zuvor. Bei Auswertung würden wahrscheinlich Eingaben aus veraltetem Item hinsichtlich vorliegender Niereninsuffizienz aggregiert werden. | Test ist nicht erfolgt |
-| 17.03.2025 | MvB | meda_fe_id | Ursprünglich falsch benannt, aufgrund der Datenbankstruktur müssen Daten auf <strong>medikationsanalyse_fe_id</strong> migriert werden | Test ist nicht erfolgt |
+| 30.09.2024 | | MvB | alle Felder | Initiale Version | Test ist erfolgt |
+| Nov 2024 | | MvB | meda_leber_insuf | Neue Version von <strong>fall_leber_insuf</strong>,<br> Konstrukt soll zeitlich besser eingeordnet werden,<br> Zeitpunkt betreffender Medikationsanalyse, <br> Daten von <strong>fall_leber_insuf</strong> auf <strong>meda_leber_insuf</strong> migrieren | Test ist nicht erfolgt |
+| Nov 2024 | | MvB | meda_leber_insuf_ausmass | Neue Version von <strong>fall_leber_insuf_ausmass</strong>,<br>  Konstrukt soll zeitlich besser eingeordnet werden, Zeitpunkt betreffender Medikationsanalyse,<br>  Daten von <strong>fall_leber_insuf_ausmass</strong> auf <strong>meda_leber_insuf_ausmass</strong> migrieren | Test ist nicht erfolgt |
+| Nov 2024 | | MvB | meda_nieren_insuf_chron | Neue Version von <strong>fall_nieren_insuf_chron</strong>,<br>  Konstrukt soll zeitlich besser eingeordnet werden, Zeitpunkt betreffender Medikationsanalyse,<br>  Daten von <strong>fall_nieren_insuf_chron</strong> auf <strong>meda_nieren_insuf_chron</strong> migrieren | Test ist nicht erfolgt |
+| Nov 2024 | | MvB | meda_nieren_insuf_dialysev | Neue Version von <strong>fall_nieren_insuf_dialysev</strong> ,<br>  Konstrukt soll zeitlich besser eingeordnet werden, Zeitpunkt betreffender Medikationsanalyse,<br>  Daten von <strong>fall_nieren_insuf_dialysev</strong> auf <strong>meda_nieren_insuf_dialysev</strong> migrieren | Test ist nicht erfolgt |
+| Nov 2024 | | MvB | meda_schwanger_mo | Neue Version von <strong>fall_schwanger_mo</strong>,<br>  Konstrukt soll zeitlich besser eingeordnet werden, Zeitpunkt betreffender Medikationsanalyse,<br>  Daten von <strong>fall_schwanger_mo</strong> auf <strong>meda_schwanger_mo</strong> migrieren | Test ist nicht erfolgt |
+| 17.03.2025 | | MvB | mrp_ip_klasse | Initiale Version stillgelegt (@HIDDEN), da sich die Ausprägung der Interpolarklassen geändert hat. | Test ist nicht erfolgt |
+| 17.03.2025 | | MvB | mrp_ip_klasse_01 | neue Version von <em>mrp_ip_klasse</em> mit Ausprägungen:<br> 1, Drug-Drug <br> 2, Drug-Disease <br> 3, Drug-Niereninsuffizienz | Test ist nicht erfolgt |
+| 17.03.2025 | | MvB | mrp_ip_klasse_labor | initiale Version stillgelegt (@HIDDEN), da sich betreffende Interpolarklassen geändert hat | Test ist nicht erfolgt |
+| 17.03.2025 | | MvB | mrp_ip_klasse_nieren_insuf | Neue Version von <strong>mrp_ip_klasse_labor</strong> mit Ausprägungen: <br> 1, 60-89 ml/min/1,73m²<br> 2, 45-59 ml/min/1,73m² <br> 3, 30-44 ml/min/1,73m² <br> 4, 15-29 ml/min/1,73m² <br> 5, <15 ml/min/1,73m² und/oder Nierenersatzverfahren. <br> Es wurde eine neuen Variable gewählt, da hier ein anderes Konstrukt abgebildet wird, als zuvor. Bei Auswertung würden wahrscheinlich Eingaben aus veraltetem Item hinsichtlich vorliegender Niereninsuffizienz aggregiert werden. | Test ist nicht erfolgt |
+| 17.03.2025 | | MvB | ret_ip_klasse | Initiale Version stillgelegt (@HIDDEN), da sich die Ausprägung der Interpolarklassen geändert hat. | Test ist nicht erfolgt |
+| 17.03.2025 | | MvB | ret_ip_klasse_01 | Neue Version von <strong>ret_ip_klasse</strong> mit Ausprägungen:<br> 1, Drug-Drug <br> 2, Drug-Disease <br> 3, Drug-Niereninsuffizienz | Test ist nicht erfolgt |
+| 17.03.2025 | | MvB | ret_ip_klasse_labor | Initiale Version stillgelegt (@HIDDEN), da sich betreffende Interpolarklassen geändert hat. | Test ist nicht erfolgt |
+| 17.03.2025 | | MvB | ret_ip_klasse_nieren_insuf | Neue Version von <strong>ret_ip_klasse_labor</strong> mit Ausprägungen: <br> 1, 60-89 ml/min/1,73m²<br> 2, 45-59 ml/min/1,73m² <br> 3, 30-44 ml/min/1,73m² <br> 4, 15-29 ml/min/1,73m² <br> 5, <15 ml/min/1,73m² und/oder Nierenersatzverfahren. <br>Es wurde eine neuen Variable gewählt, da hier ein anderes Konstrukt abgebildet wird, als zuvor. Bei Auswertung würden wahrscheinlich Eingaben aus veraltetem Item hinsichtlich vorliegender Niereninsuffizienz aggregiert werden. | Test ist nicht erfolgt |
+| 17.03.2025 | | MvB | meda_fe_id | Ursprünglich falsch benannt, aufgrund der Datenbankstruktur müssen Daten auf <strong>medikationsanalyse_fe_id</strong> migriert werden | Test ist nicht erfolgt |
 
