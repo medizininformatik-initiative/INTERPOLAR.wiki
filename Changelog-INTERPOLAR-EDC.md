@@ -25,7 +25,7 @@ Es sollen tabellarisch die folgenden Angaben gemacht werden:
 | Datum | Version | Author | betroffene Felder | Beschreibung | Test 
 | --- | --- | --- | --- | --- | --- |
 | _neuer Eintrag_ |  |  |  |
-| 30.09.2024 | | MvB | alle Felder | Initiale Version | Test ist erfolgt |
+| 30.09.2024 | v0.2.5 | MvB | alle Felder | Initiale Version | Test ist erfolgt |
 | Nov 2024 | | MvB | meda_leber_insuf | Neue Version von <strong>fall_leber_insuf</strong>,<br> Konstrukt soll zeitlich besser eingeordnet werden,<br> Zeitpunkt betreffender Medikationsanalyse, <br> Daten von <strong>fall_leber_insuf</strong> auf <strong>meda_leber_insuf</strong> migrieren | Test ist nicht erfolgt |
 | Nov 2024 | | MvB | meda_leber_insuf_ausmass | Neue Version von <strong>fall_leber_insuf_ausmass</strong>,<br>  Konstrukt soll zeitlich besser eingeordnet werden, Zeitpunkt betreffender Medikationsanalyse,<br>  Daten von <strong>fall_leber_insuf_ausmass</strong> auf <strong>meda_leber_insuf_ausmass</strong> migrieren | Test ist nicht erfolgt |
 | Nov 2024 | | MvB | meda_nieren_insuf_chron | Neue Version von <strong>fall_nieren_insuf_chron</strong>,<br>  Konstrukt soll zeitlich besser eingeordnet werden, Zeitpunkt betreffender Medikationsanalyse,<br>  Daten von <strong>fall_nieren_insuf_chron</strong> auf <strong>meda_nieren_insuf_chron</strong> migrieren | Test ist nicht erfolgt |
