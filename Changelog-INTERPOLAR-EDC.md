@@ -44,6 +44,6 @@ Es sollen tabellarisch die folgenden Angaben gemacht werden:
 | 24.03.2025 | v0.2.9 | MvB | meda_additional_values | Für potentielle zusätzliche Werte @HIDDEN hinzugefügt | Test ist nicht erfolgt |
 | 24.03.2025 | v0.2.9 | MvB | mrp_additional_values | Für potentielle zusätzliche Werte @HIDDEN hinzugefügt | Test ist nicht erfolgt |
 | 24.03.2025 | v0.2.9 | MvB | ret_additional_values | Für potentielle zusätzliche Werte @HIDDEN hinzugefügt | Test ist nicht erfolgt |
-| 24.03.2025 | v0.2.9 | MvB | fall_fhir_enc_id | Neues Feld zur besseren Abgrenzung von fall_id (FHIR vs. KIS-IDs) | Test ist nicht erfolgt |
+| 24.03.2025 | v0.2.9 | MvB | fall_fhir_enc_id | Neues Feld zur besseren Abgrenzung von <strong>fall_id</strong> (FHIR vs. KIS-IDs) | Test ist nicht erfolgt |
 | 07.04.2025 | v0.2.9 | MvB | fall_gewicht_aktl_einheit / fall_groesse_einheit | Initiale Version stillgelegt (@HIDDEN), da Einheiten von Freitext in kg/cm umgerechnet und ausgewiesen werden | Test ist nicht erfolgt |
 | 07.04.2025 | v0.2.9 | MvB | meda_gewicht_aktl_einheit / meda_groesse_einheit | Initiale Version stillgelegt (@HIDDEN), da Einheiten von Freitext in kg/cm umgerechnet und ausgewiesen werden | Test ist nicht erfolgt |
