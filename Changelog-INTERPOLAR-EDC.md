@@ -39,5 +39,10 @@ Es sollen tabellarisch die folgenden Angaben gemacht werden:
 | 17.03.2025 | v0.2.8 | MvB | ret_ip_klasse_01 | Neue Version von <strong>ret_ip_klasse</strong> mit Ausprägungen:<br> 1, Drug-Drug <br> 2, Drug-Disease <br> 3, Drug-Niereninsuffizienz | Test ist nicht erfolgt |
 | 17.03.2025 | v0.2.8 | MvB | ret_ip_klasse_labor | Initiale Version stillgelegt (@HIDDEN), da sich betreffende Interpolarklassen geändert hat. | Test ist nicht erfolgt |
 | 17.03.2025 | v0.2.8 | MvB | ret_ip_klasse_nieren_insuf | Neue Version von <strong>ret_ip_klasse_labor</strong> mit Ausprägungen: <br> 1, 60-89 ml/min/1,73m²<br> 2, 45-59 ml/min/1,73m² <br> 3, 30-44 ml/min/1,73m² <br> 4, 15-29 ml/min/1,73m² <br> 5, <15 ml/min/1,73m² und/oder Nierenersatzverfahren. <br>Es wurde eine neuen Variable gewählt, da hier ein anderes Konstrukt abgebildet wird, als zuvor. Bei Auswertung würden wahrscheinlich Eingaben aus veraltetem Item hinsichtlich vorliegender Niereninsuffizienz aggregiert werden. | Test ist nicht erfolgt |
-| 17.03.2025 | v0.2.8 | MvB | meda_fe_id | Ursprünglich falsch benannt, aufgrund der Datenbankstruktur müssen Daten auf <strong>medikationsanalyse_fe_id</strong> migriert werden | Test ist nicht erfolgt |
-
+| 24.03.2025 | v0.2.9 | MvB | pat_additional_values | Für potentielle zusätzliche Werte @HIDDEN hinzugefügt | Test ist nicht erfolgt |
+| 24.03.2025 | v0.2.9 | MvB | fall_additional_values | Für potentielle zusätzliche Werte @HIDDEN hinzugefügt | Test ist nicht erfolgt |
+| 24.03.2025 | v0.2.9 | MvB | meda_additional_values | Für potentielle zusätzliche Werte @HIDDEN hinzugefügt | Test ist nicht erfolgt |
+| 24.03.2025 | v0.2.9 | MvB | mrp_additional_values | Für potentielle zusätzliche Werte @HIDDEN hinzugefügt | Test ist nicht erfolgt |
+| 24.03.2025 | v0.2.9 | MvB | ret_additional_values | Für potentielle zusätzliche Werte @HIDDEN hinzugefügt | Test ist nicht erfolgt |
+| 07.04.2025 | v0.2.9 | MvB | fall_gewicht_aktl_einheit / fall_groesse_einheit | Initiale Version stillgelegt (@HIDDEN), da Einheiten von Freitext in kg/cm umgerechnet und ausgewiesen werden | Test ist nicht erfolgt |
+| 07.04.2025 | v0.2.9 | MvB | meda_gewicht_aktl_einheit / meda_groesse_einheit | Initiale Version stillgelegt (@HIDDEN), da Einheiten von Freitext in kg/cm umgerechnet und ausgewiesen werden | Test ist nicht erfolgt |
