@@ -4,7 +4,9 @@
 
 ### Welche Medication Ressourcen sind verpflichtend?
 
-Um in Echtzeit eine Aussage darüber treffen können, welche Medikamente einen Patienten zu einem bestimmten Zeitpunkt gegeben wurden, wird die Information der aktuellen Verordnungen eines Falles benötigt. Im MII-Kerndatensatz wird die Verordnung über die Ressource MedicationRequest abgebildet. Daher ist für die Befüllung der in Zukunft verordneten Medikamente die Ressource `Medication` als auch die `MedicationRequest` relevant. 
+Um in Echtzeit eine Aussage darüber treffen können, welche Medikamente einen Patienten zu einem bestimmten Zeitpunkt gegeben wurden, wird die Information der aktuellen Verordnungen eines Falles benötigt. Im MII-Kerndatensatz wird die Verordnung über die Ressource MedicationRequest abgebildet. Daher ist für die Befüllung der in Zukunft verordneten Medikamente die Ressource `Medication` als auch die `MedicationRequest` relevant.
+
+Siehe [20250325_Table_Description_relevant.xlsx](https://tmfev.sharepoint.com/:x:/r/sites/tmf/mi-i/Modul3Projekte/INTERPOLAR/3_Taskforces/TF%20Datenflussmodell/20250325_Table_Description_relevant.xlsx?d=w1cd527e4935d43e98363825beb77f86c&csf=1&web=1&e=aIsXo0)
 
 ### Werden die Namen der Patienten in der Ressource Patient benötigt?
 
