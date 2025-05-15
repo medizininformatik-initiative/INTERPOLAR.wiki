@@ -2,6 +2,7 @@
 - [ ] Tickets für Bugs/Features inkl. Beschreibung erstellen. Dabei Label und Bearbeiter vergeben und dem obigen Meilenstein zuweisen.
 - [ ] Tickets in Feature-Branches bearbeiten und anschließend in Branch 'develop' mergen und anschließend testen
 - [ ] Wenn Feature fertig ist und in 'develop' funktioniert -> in Branch 'release' mergen (Achtung: "Update with rebase" auswählen)
+- [ ] Überprüfung nach BSI-Cert Meldungen (Postgres, MariaDB, PHP, pgadmin4)
 - [ ] Integrationstest(s) in Branch 'release'
 - [ ] Sind alle Tickets abgearbeitet und alle Integrationstests durchgelaufen, dann Branch 'release' in 'main' mergen (Achtung: "Update with rebase" auswählen)
 - [ ] Release anlegen: Titel, Versions-Tag (wie oben), Target=main und Release Notes einfügen + generieren -> 'Publish Release' klicken
