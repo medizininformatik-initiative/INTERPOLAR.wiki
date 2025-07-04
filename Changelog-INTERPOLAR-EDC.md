@@ -24,6 +24,8 @@ Es sollen tabellarisch die folgenden Angaben gemacht werden:
 
 | Datum | Version | Author | betroffene Felder | Beschreibung | Test 
 | --- | --- | --- | --- | --- | --- |
+| 04.07.2025 | v1.0.1 | MvB | ret_bewerter2_pipeline | Behebung eines Schreibfehlers bei Wiedereinfügung ret_bewerter2_pipline --> ret_bewerter2_pipeline | Test sind im REDCap-Test erfolgt.|
+| 04.07.2025 | v1.0.1 | MvB | ret_bewerter2_pipeline / ret_bewerter3 | Zuvor entfallene Arbeitsfelder zur Übereinstimmung mit der Datenbank wieder eingefügt | Test sind im REDCap-Test erfolgt.|
 | 27.06.2025 | v1.0.0 | MvB | ret_id | Kreierung der ret_id in REDCap entfernt, damit die ID importiert werden kann | Test sind im REDCap-Test erfolgt.|
 | 12.06.2025 | v1.0.0 | MvB | db_filter_5 <br> db_filter_6 <br> db_filter_7 <br> db_filter_8 | Zusammenfassung von Dashbordfilterkomponenten in einem Trigger | Test: Bei erstmaliger Implementierung der Version 1.0.0 muss unter Application Data Quality Rule H (Incorrect values for calculated fields) ausgeführt werden|
 | 15.05.2025 | v0.2.10 | MvB | projekt_versionsnummer | Patient-Instrument: Verstecktes Feld, in dem die aktuelle Versionsnummer des TS-Release mitgeführt wird hinzugefügt, um die Version der Komponenten gegeneinander abgleichen zu können.<br><strong>Muss manuell gepflegt werden!</strong> | Test ist nicht erforderlich. |
