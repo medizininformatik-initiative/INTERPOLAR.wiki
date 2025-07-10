@@ -7,4 +7,6 @@
 - [ ] Sind alle Tickets abgearbeitet und alle Integrationstests durchgelaufen, dann Branch 'release' in 'main' mergen (Achtung: "Update with rebase" auswählen)
 - [ ] Release anlegen: Titel, Versions-Tag (wie oben), Target=main und Release Notes einfügen + generieren -> 'Publish Release' klicken
 - [ ] Meilenstein (siehe oben) schließen => close
-- [x] ggf. GitHub Pages (temp.) manuelles generieren, siehe [github->actions](https://github.com/medizininformatik-initiative/INTERPOLAR/actions): letzten Job mit Namen "pages build and deployment" anklicken -> Button "Re-run all Jobs" klicken. Anschließend erzeugte [INTERPOLAR GitHub Page](https://medizininformatik-initiative.github.io/INTERPOLAR/) prüfen.
+- [ ] GitHub Pages:
+   - [ ] GitHub Pages: Pull-Request Branch [github-pages](https://github.com/medizininformatik-initiative/INTERPOLAR/tree/github-pages)<-[main](https://github.com/medizininformatik-initiative/INTERPOLAR/tree/main), damit Standard Erzeugung getriggert wird.
+   - [ ] ggf. GitHub Pages via GitHub Actions (temp.) manuelles generieren, siehe [github->actions](https://github.com/medizininformatik-initiative/INTERPOLAR/actions): letzten Job mit Namen "pages build and deployment" anklicken -> Button "Re-run all Jobs" klicken. Anschließend erzeugte [INTERPOLAR GitHub Page](https://medizininformatik-initiative.github.io/INTERPOLAR/) prüfen.
