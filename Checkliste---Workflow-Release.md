@@ -4,7 +4,7 @@
 - [ ] TC Release in DB-Init File ([Postgres-cds_hub/init/030_db_parameter.sql](https://github.com/medizininformatik-initiative/INTERPOLAR/blob/main/Postgres-cds_hub/init/030_db_parameter.sql), Parameter: 'release_version' und 'release_version_date') auf die aktuelle Version setzen
 - [ ] Wenn Feature fertig ist und in 'develop' funktioniert -> in Branch 'release' mergen (Achtung: "Update with rebase" auswählen)
 - [ ] Überprüfung nach [BSI-Cert Meldungen](https://wid.cert-bund.de/portal/wid/kurzinformationen) (Postgres, MariaDB, PHP, pgadmin4)
-- [ ] Integrationstest(s) in Branch 'release'
+- [ ] Integrationstest(s) in Branch 'release' (Hinweis: vorher Upstream Docker Images aktualisieren mit ``docker compose pull``)
 - [ ] Sind alle Tickets abgearbeitet und alle Integrationstests durchgelaufen, dann Branch 'release' in 'main' mergen (Achtung: "Update with rebase" auswählen)
 - [ ] Release anlegen: Titel, Versions-Tag (wie oben), Target=main und Release Notes einfügen + generieren -> 'Publish Release' klicken
 - [ ] Meilenstein (siehe oben) schließen => close
