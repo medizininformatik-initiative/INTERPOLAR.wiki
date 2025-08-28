@@ -11,3 +11,4 @@
 - [ ] GitHub Pages:
    - [ ] GitHub Pages: Pull-Request Branch [github-pages](https://github.com/medizininformatik-initiative/INTERPOLAR/tree/github-pages)<-[main](https://github.com/medizininformatik-initiative/INTERPOLAR/tree/main), damit Standard Erzeugung getriggert wird.
    - [ ] ggf. GitHub Pages via GitHub Actions (temp.) manuelles generieren, siehe [github->actions](https://github.com/medizininformatik-initiative/INTERPOLAR/actions): letzten Job mit Namen "pages build and deployment" anklicken -> Button "Re-run all Jobs" klicken. Anschließend erzeugte [INTERPOLAR GitHub Page](https://medizininformatik-initiative.github.io/INTERPOLAR/) prüfen.
+- [ ] Checken, ob die WP7 Listen alle aktuell sind und im main-Branch gepushed sind.
