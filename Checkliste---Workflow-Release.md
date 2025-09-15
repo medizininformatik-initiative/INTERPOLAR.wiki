@@ -1,7 +1,7 @@
 - [ ] Meilenstein Release "vX.Y.Z" anlegen
 - [ ] Tickets für Bugs/Features inkl. Beschreibung erstellen. Dabei Label und Bearbeiter vergeben und dem obigen Meilenstein zuweisen.
 - [ ] Tickets in Feature-Branches bearbeiten und anschließend in Branch 'develop' mergen und anschließend testen
-- [ ] TC Release in DB-Init File ([Postgres-cds_hub/init/030_db_parameter.sql](https://github.com/medizininformatik-initiative/INTERPOLAR/blob/main/Postgres-cds_hub/init/030_db_parameter.sql), Parameter: 'release_version' und 'release_version_date') auf die aktuelle Version setzen
+- [ ] TC Release in DB-Init File ([Postgres-cds_hub/init/030_db_parameter.sql](https://github.com/medizininformatik-initiative/INTERPOLAR/blob/main/Postgres-cds_hub/init/030_db_parameter.sql), Parameter: 'release_version', 'release_version_nr' und 'release_version_date') auf die aktuelle Version setzen
 - [ ] Wenn Feature fertig ist und in 'develop' funktioniert -> in Branch 'release' mergen (Achtung: "Update with rebase" auswählen)
 - [ ] Überprüfung nach [BSI-Cert Meldungen](https://wid.cert-bund.de/portal/wid/kurzinformationen) (Postgres, MariaDB, PHP, pgadmin4)
 - [ ] Integrationstest(s) in Branch 'release' (Hinweis: vorher Upstream Docker Images aktualisieren mit ``docker compose pull``)
