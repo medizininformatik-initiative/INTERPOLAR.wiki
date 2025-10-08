@@ -1,12 +1,14 @@
 - [ ] Meilenstein Release "vX.Y.Z" anlegen
 - [ ] Tickets für Bugs/Features inkl. Beschreibung erstellen. Dabei Label und Bearbeiter vergeben und dem obigen Meilenstein zuweisen.
 - [ ] Tickets in Feature-Branches bearbeiten und anschließend in Branch 'develop' mergen und anschließend testen
-- [ ] TC Release in DB-Init File ([Postgres-cds_hub/init/030_db_parameter.sql](https://github.com/medizininformatik-initiative/INTERPOLAR/blob/main/Postgres-cds_hub/init/030_db_parameter.sql), Parameter: 'release_version', 'release_version_nr' und 'release_version_date') auf die aktuelle Version setzen
 - [ ] Wenn Feature fertig ist und in 'develop' funktioniert -> in Branch 'release' mergen (Achtung: "Update with rebase" auswählen)
+- [ ] Release anlegen: Titel, Versions-Tag (wie oben), Target=main und Release Notes einfügen + generieren -> 'Save Draft' klicken
+- [ ] TC Release in release-version.txt anpassen
+- [ ] TC Release in DB-Init File ([Postgres-cds_hub/init/030_db_parameter.sql](https://github.com/medizininformatik-initiative/INTERPOLAR/blob/main/Postgres-cds_hub/init/030_db_parameter.sql), Parameter: 'release_version', 'release_version_nr' und 'release_version_date') auf die aktuelle Version setzen
 - [ ] Überprüfung nach [BSI-Cert Meldungen](https://wid.cert-bund.de/portal/wid/kurzinformationen) (Postgres, MariaDB, PHP, pgadmin4)
 - [ ] Integrationstest(s) in Branch 'release' (Hinweis: vorher Upstream Docker Images aktualisieren mit ``docker compose pull``)
 - [ ] Sind alle Tickets abgearbeitet und alle Integrationstests durchgelaufen, dann Branch 'release' in 'main' mergen (Achtung: "Update with rebase" auswählen)
-- [ ] Release anlegen: Titel, Versions-Tag (wie oben), Target=main und Release Notes einfügen + generieren -> 'Publish Release' klicken
+- [ ] 'Publish Release' klicken
 - [ ] Meilenstein (siehe oben) schließen => close
 - [ ] GitHub Pages:
    - [ ] GitHub Pages: Pull-Request Branch [github-pages](https://github.com/medizininformatik-initiative/INTERPOLAR/tree/github-pages)<-[main](https://github.com/medizininformatik-initiative/INTERPOLAR/tree/main), damit Standard Erzeugung getriggert wird.
