@@ -1,9 +1,12 @@
-- [ ] Meilenstein Release "vX.Y.Z" anlegen
-- [ ] Tickets für Bugs/Features inkl. Beschreibung erstellen. Dabei Label und Bearbeiter vergeben und dem obigen Meilenstein zuweisen.
-- [ ] Tickets in Feature-Branches bearbeiten und anschließend in Branch 'develop' mergen und anschließend testen
-- [ ] Release anlegen: Titel, Versions-Tag (wie oben), Target=main und Release Notes einfügen + generieren -> 'Save Draft' klicken
-- [ ] TC Release in release-version.txt anpassen
-- [ ] TC Release in DB-Init File ([Postgres-cds_hub/init/030_db_parameter.sql](https://github.com/medizininformatik-initiative/INTERPOLAR/blob/main/Postgres-cds_hub/init/030_db_parameter.sql), Parameter: 'release_version', 'release_version_nr' und 'release_version_date') auf die aktuelle Version setzen
+- [ ] Meilenstein Release "vX.Y.Z" anlegen ([SemVer](https://semver.org/))
+- [ ] Tickets (Issue) ...
+   - [ ] inkl. Beschreibung erstellen. Dabei Label, Typ, Projekt=INTERPOLAR und Bearbeiter vergeben und dem obigen Meilenstein zuweisen.
+   - [ ] in Feature-Branches bearbeiten und Änderungen mit aussagekräftigen Commit Messages versehen (siehe [Conventional Commit Messages](https://gist.github.com/qoomon/5dfcdf8eec66a051ecd85625518cfd13))
+   - [ ] ist das Issue umgesetzt, Feature-Branch in Branch 'develop' mergen ([Pull Request](https://github.com/medizininformatik-initiative/INTERPOLAR/pulls)). Neuen Stand in develop testen.
+- [ ] Release anlegen:
+   - [ ] Titel, Versions-Tag (wie oben), Target=main und [Release Notes](https://keepachangelog.com/en/1.0.0/) einfügen + generieren -> 'Save Draft' klicken
+   - [ ] TC Release in release-version.txt anpassen
+   - [ ] TC Release in DB-Init File ([Postgres-cds_hub/init/030_db_parameter.sql](https://github.com/medizininformatik-initiative/INTERPOLAR/blob/main/Postgres-cds_hub/init/030_db_parameter.sql), Parameter: 'release_version', 'release_version_nr' und 'release_version_date') auf die aktuelle Version setzen
 - [ ] Überprüfung nach [BSI-Cert Meldungen](https://wid.cert-bund.de/portal/wid/kurzinformationen) (Postgres, MariaDB, PHP, pgadmin4)
 - [ ] Wenn Feature fertig ist und in 'develop' funktioniert -> in Branch 'release' mergen (Achtung: "Update with rebase" auswählen)
 - [ ] Integrationstest(s) in Branch 'release' (Hinweis: vorher Upstream Docker Images aktualisieren mit ``docker compose pull``)
@@ -11,7 +14,7 @@
 - [ ] 'Publish Release' klicken
 - [ ] Meilenstein (siehe oben) schließen => close
 - [ ] GitHub Pages:
-   - [ ] GitHub Pages: Pull-Request Branch [github-pages](https://github.com/medizininformatik-initiative/INTERPOLAR/tree/github-pages)<-[main](https://github.com/medizininformatik-initiative/INTERPOLAR/tree/main), damit Standard Erzeugung getriggert wird.
+   - [ ] Pull-Request Branch [github-pages](https://github.com/medizininformatik-initiative/INTERPOLAR/tree/github-pages)<-[main](https://github.com/medizininformatik-initiative/INTERPOLAR/tree/main), damit Standard Erzeugung getriggert wird.
    - [ ] ggf. GitHub Pages via GitHub Actions (temp.) manuelles generieren, siehe [github->actions](https://github.com/medizininformatik-initiative/INTERPOLAR/actions): letzten Job mit Namen "pages build and deployment" anklicken -> Button "Re-run all Jobs" klicken. Anschließend erzeugte [INTERPOLAR GitHub Page](https://medizininformatik-initiative.github.io/INTERPOLAR/) prüfen.
 - [ ] Checken, ob die WP7 Listen alle aktuell sind und im main-Branch gepushed sind.
 - [ ] Infos verteilen
