@@ -24,6 +24,8 @@ Es sollen tabellarisch die folgenden Angaben gemacht werden:
 
 | Datum | Version | Author | betroffene Felder | Beschreibung | Test 
 | --- | --- | --- | --- | --- | --- |
+| 03.12.2025 | v1.4.2 | MvB | ret_gewiss_trigger1_falsch <br> ret_gewiss_datengrundl1_1 <br> ret_gewiss_datengrundl1_1_oth <br> ret_gewiss_datengrundl1_2 <br> ret_gewiss_datengrundl1_2_oth <br> ret_gewiss_datengrundl2_1 <br> ret_gewiss_datengrundl2_1_oth <br> ret_gewiss_datengrundl2_2 <br> ret_gewiss_datengrundl2_2_oth | Retrolektive MRP-Bewertung: Erweiterung der Bewertungsabfrage zu MRP nicht bestätigt --> sachlich richtig aber falsche Datengrundlage | Test sind im REDCap-Test erfolgt.|
+| 03.12.2025 | v1.4.2 | MvB | ret_meda_dat_referenz | Retrolektive MRP-Bewertung: Datumsfeld für einfache Nutzerreferenz auf Datum zugrundeliegender Medikationsanalyse | Test sind im REDCap-Test erfolgt.|
 | 04.07.2025 | v1.0.1 | MvB | ret_bewerter2_pipeline | Behebung eines Schreibfehlers bei Wiedereinfügung ret_bewerter2_pipline --> ret_bewerter2_pipeline | Test sind im REDCap-Test erfolgt.|
 | 04.07.2025 | v1.0.1 | MvB | ret_bewerter2_pipeline / ret_bewerter3 | Zuvor entfallene Arbeitsfelder zur Übereinstimmung mit der Datenbank wieder eingefügt | Test sind im REDCap-Test erfolgt.|
 | 27.06.2025 | v1.0.0 | MvB | ret_id | Kreierung der ret_id in REDCap entfernt, damit die ID importiert werden kann | Test sind im REDCap-Test erfolgt.|
