@@ -1,0 +1,3 @@
+- [ ] Frontend_Table_Description neu generieren
+- [ ] SQL-Scripte neu generieren
+- [ ] DB Updaten auf Testssystemen
