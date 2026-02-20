@@ -3,7 +3,7 @@
    - [ ] inkl. Beschreibung erstellen. Dabei Label, Typ, Projekt=INTERPOLAR und Bearbeiter vergeben und dem obigen Meilenstein zuweisen.
    - [ ] in Feature-Branches bearbeiten und Änderungen mit aussagekräftigen Commit Messages versehen (siehe [Conventional Commit Messages](https://gist.github.com/qoomon/5dfcdf8eec66a051ecd85625518cfd13))
    - [ ] ist das Issue umgesetzt, Feature-Branch in Branch 'develop' mergen ([Pull Request](https://github.com/medizininformatik-initiative/INTERPOLAR/pulls)). Neuen Stand in develop testen.
-- [ ] Release anlegen:
+- [ ] [Release](https://github.com/medizininformatik-initiative/INTERPOLAR/releases) anlegen:
    - [ ] Titel, Versions-Tag (wie oben), Target=main und [Release Notes](https://keepachangelog.com/en/1.0.0/) einfügen + generieren -> 'Save Draft' klicken
    - [ ] TC Release in release-version.txt anpassen
    - [ ] TC Release in DB-Init File ([Postgres-cds_hub/init/030_db_parameter.sql](https://github.com/medizininformatik-initiative/INTERPOLAR/blob/main/Postgres-cds_hub/init/030_db_parameter.sql), Parameter: 'release_version', 'release_version_nr' und 'release_version_date') auf die aktuelle Version setzen
