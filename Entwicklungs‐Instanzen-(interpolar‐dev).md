@@ -1,3 +1,5 @@
+Die Ports der verschiedenen Entwicklungsinstanzen werden in [R-cdstoolchain/StartDebugCDSToolChain.R#L41](https://github.com/medizininformatik-initiative/INTERPOLAR/blob/66a54940267aa7fc21cf9263d0a9bab51ab7ac78/R-cdstoolchain/StartDebugCDSToolChain.R#L41) konfiguriert und sind in dieser Tabelle dargestellt.
+
 Instanz / Ordner | Verwendung | Port CDS_HUB_DB | Port REDCap | Port pgadmin | Port Blaze-DIC
 -- | -- | -- | -- | -- | -- 
 INTERPOLAR | TOP-Framework Tests | 15433 | 8093 | 8093 | 8080
