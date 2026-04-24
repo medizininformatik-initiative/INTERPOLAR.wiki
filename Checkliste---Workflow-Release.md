@@ -8,6 +8,7 @@
    - [ ] TC Release in release-version.txt anpassen
    - [ ] TC Release in DB-Init File ([Postgres-cds_hub/init/030_db_parameter.sql](https://github.com/medizininformatik-initiative/INTERPOLAR/blob/main/Postgres-cds_hub/init/030_db_parameter.sql), Parameter: 'release_version', 'release_version_nr' und 'release_version_date') auf die aktuelle Version setzen
 - [ ] Alle R-Module checken und bauen in R
+   - [ ] Den docker immer mit docker build --no-cache bauen
 - [ ] Überprüfung nach [BSI-Cert Meldungen](https://wid.cert-bund.de/portal/wid/kurzinformationen) (Postgres, MariaDB, PHP, pgadmin4)
 - [ ] Wenn Feature fertig ist und in 'develop' funktioniert -> in Branch 'release' mergen (Achtung: "Update with rebase" auswählen)
 - [ ] Integrationstest(s) in Branch 'release' (Hinweis: vorher Upstream Docker Images aktualisieren mit ``docker compose pull``)
