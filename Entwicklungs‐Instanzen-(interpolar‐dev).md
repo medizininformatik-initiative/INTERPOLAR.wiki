@@ -2,7 +2,7 @@ Die Ports der verschiedenen Entwicklungsinstanzen werden in [R-cdstoolchain/Star
 
 Instanz / Ordner | Verwendung | Port CDS_HUB_DB | Port REDCap | Port pgadmin | Port Blaze-DIC
 -- | -- | -- | -- | -- | -- 
-INTERPOLAR | TOP-Framework Tests | 15433 | 8093 | 8093 | 8080
+INTERPOLAR | TOP-Framework Tests | 15433 | 8083 | 8093 | 8080
 INTERPOLAR_dev_db | Datenbank-Entwicklung + Tests | 15432 | 8082 | 8089 | -
 INTERPOLAR_dev_r | R-Entwicklung + Tests | 25432 | 28082 | 28089 | -
 INTERPOLAR_dev_r_4 | R-Entwicklung + Tests | 45432 | 48082 | 48089 | -
