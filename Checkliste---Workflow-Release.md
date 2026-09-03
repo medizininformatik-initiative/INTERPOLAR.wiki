@@ -6,7 +6,7 @@
 - [ ] [Release](https://github.com/medizininformatik-initiative/INTERPOLAR/releases) anlegen:
    - [ ] Titel, Versions-Tag (wie oben), Target=main und [Release Notes](https://keepachangelog.com/en/1.0.0/) einfügen + generieren -> 'Save Draft' klicken
    - [ ] TC Release in release-version.txt anpassen
-   - [ ] TC Release in DB-Init File ([Postgres-cds_hub/init/030_db_parameter.sql](https://github.com/medizininformatik-initiative/INTERPOLAR/blob/main/Postgres-cds_hub/init/030_db_parameter.sql), Parameter: 'release_version', 'release_version_nr' und 'release_version_date') auf die aktuelle Version setzen
+   - [ ] TC Release in DB-Init File ([Postgres-cds_hub/sql/base/030_db_parameter.sql](https://github.com/medizininformatik-initiative/INTERPOLAR/blob/main/Postgres-cds_hub/sql/base/030_db_parameter.sql), Parameter: 'release_version', 'release_version_nr' und 'release_version_date') auf die aktuelle Version setzen
 - [ ] Alle R-Module checken und bauen in R
    - [ ] Den docker immer mit `docker compose build --no-cache` bauen
 - [ ] Überprüfung nach [BSI-Cert Meldungen](https://wid.cert-bund.de/portal/wid/kurzinformationen) (Postgres, MariaDB, PHP, pgadmin4)
